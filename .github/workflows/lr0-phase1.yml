@@ -1,0 +1,29 @@
+name: LR0 phase 1 engineering verification
+on:
+  pull_request:
+    paths:
+      - 'benchmarks/lr0_phase1/**'
+      - '.github/workflows/lr0-phase1.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r benchmarks/m0/requirements.txt
+      - run: python -m pip freeze > lr0-phase1-environment.txt
+      - run: python -m unittest discover -s benchmarks/lr0_phase1 -v
+      - run: python benchmarks/lr0_phase1/run.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lr0-phase1
+          path: |
+            lr0-phase1-results.json
+            lr0-phase1-environment.txt
