@@ -1,0 +1,61 @@
+{
+  "run": 46460772382,
+  "job": 141996057038,
+  "tested_commit": "d71a0ea23be88dfcf381e36cbe1370dfa08fc384",
+  "classification": "summary extracted from successful CI log; full 42-state JSON in workflow artifact",
+  "static": {
+    "original_p_mw": 30.982268041237116,
+    "original_ups_loss_mw": 0.7422680412371161,
+    "two_half_p_mw": 31.162118380062306,
+    "two_half_ups_loss_mw": 0.9221183800623045,
+    "one_full_p_mw": 31.45008403361345,
+    "one_full_ups_loss_mw": 1.2100840336134482,
+    "mv_required_a": 1154.7005383792516,
+    "mv_candidate_a": 630,
+    "mv_full_rating_screen_pass": false,
+    "alternator_rebased_xdpp": 0.12658227848101264,
+    "ideal_initial_ka": 35.63333692654722,
+    "alternator_sustained_ka": 17.703
+  },
+  "baseline": {
+    "outage": null,
+    "counts": {
+      "half": 32,
+      "full": 0
+    },
+    "served_it_mw": 24,
+    "load_mw": 31.162118380062306,
+    "load_mvar": 6.448869070233913,
+    "ups_loss_mw": 0.9221183800623045,
+    "source_mw": 31.24360276711886,
+    "network_loss_mw": 0.08148438706596761,
+    "min_vm_pu": 0.9776508719573942,
+    "max_trafo_pct": 40.68733414856512,
+    "max_line_pct": 14.681777077041147,
+    "flags": []
+  },
+  "summary": {
+    "states": 42,
+    "flagged": 0,
+    "worst": {
+      "outage": [
+        "mv_bus",
+        "A"
+      ],
+      "counts": {
+        "half": 0,
+        "full": 16
+      },
+      "served_it_mw": 24,
+      "load_mw": 31.45008403361345,
+      "load_mvar": 6.489901953525407,
+      "ups_loss_mw": 1.2100840336134482,
+      "source_mw": 31.62229852898858,
+      "network_loss_mw": 0.17221449558500446,
+      "min_vm_pu": 0.9508154113949221,
+      "max_trafo_pct": 84.43467817829615,
+      "max_line_pct": 30.467740110959607,
+      "flags": []
+    }
+  }
+}

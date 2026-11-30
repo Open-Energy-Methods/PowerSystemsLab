@@ -3,7 +3,7 @@
 | Claim | Evidence | Status |
 |---|---|---|
 | Preliminary nameplate arithmetic | screening.py, PRELIMINARY_SCREEN.md | local analytical checks passed; review pending |
-| Network solver qualification | W0 | not started |
+| Network solver qualification | W0, PR #2 | initial balanced and synthetic fault benchmarks passed; full W0 open |
 | Equipment selection | W1 | not qualified |
 | Solved AC load flow | W2_NATIVE_EVIDENCE.md | native smoke tests passed; design review open |
 | Contingencies | W3_NATIVE_EVIDENCE.md | 41 outages, 124 states passed capacity screen; no service continuity claim |
@@ -19,3 +19,5 @@
 This folder is the work-sample entry point, not evidence of completed studies. Release a reviewed, immutable version only when the gate requirements are met. Record commits, input hashes, solver settings, reviewer and AI assistance. Keep commercial materials private unless permitted.
 
 Shared native evidence: [fault and relay qualification run](https://github.com/Open-Energy-Methods/PowerSystemsLab/actions/runs/45723843118). See [representative generator data](W4_GENERATOR_DATA.md) for the fixed-field limitation.
+
+LR0 literature-driven sensitivity: [design basis and results](LR0_DESIGN_SENSITIVITY.md). Original v0.1 results retained. 42 steady-state cases passed; narrow voltage margin requires additional robustness study. No equipment qualification or service continuity claim.
