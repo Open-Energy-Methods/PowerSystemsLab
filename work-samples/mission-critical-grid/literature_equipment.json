@@ -1,0 +1,72 @@
+{
+  "classification": "manufacturer reference data, not equipment selection",
+  "review": "LR0 consolidated critical review v1.0, §§2,5,6,9",
+  "ups": {
+    "source": "III-13, Galaxy VX 990-5850N-001 July 2025, pp21,26; III-14 990-5783M-001 September 2026 p35",
+    "rating_kw": 1500,
+    "rating_kva": 1500,
+    "voltage_v": 400,
+    "normal_efficiency": {
+      "0.25": 0.962,
+      "0.5": 0.963,
+      "0.75": 0.958,
+      "1.0": 0.952
+    },
+    "battery_efficiency": {
+      "0.25": 0.961,
+      "0.5": 0.964,
+      "0.75": 0.96,
+      "1.0": 0.956
+    },
+    "inverter_3ph_bypass_unavailable": {
+      "time_ms": [
+        10,
+        30,
+        100,
+        500,
+        1000,
+        5000
+      ],
+      "normal_a": [
+        4320,
+        4320,
+        4020,
+        3240,
+        3240,
+        3240
+      ],
+      "battery_a": [
+        4320,
+        4320,
+        3840,
+        2160,
+        2160,
+        2160
+      ],
+      "published_total_i2t_a2s": {
+        "normal": 54273600,
+        "battery": 25608960
+      }
+    }
+  },
+  "mv": {
+    "source": "III-10 Siemens 8DJH 24 catalogue p5,12–13",
+    "max_continuous_a": 630
+  },
+  "alternator": {
+    "source": "III-16 STAMFORD LV804W winding 12 p3,6",
+    "base_mva": 3.555,
+    "voltage_kv": 0.4,
+    "frequency_hz": 50,
+    "xd": 2.8,
+    "xdp": 0.196,
+    "xdpp": 0.144,
+    "x2": 0.208,
+    "x0": 0.028,
+    "tdp_s": 0.208,
+    "tdpp_s": 0.016,
+    "tdo_s": 5,
+    "ta_s": 0.083,
+    "sustained_3ph_ka": 17.703
+  }
+}
