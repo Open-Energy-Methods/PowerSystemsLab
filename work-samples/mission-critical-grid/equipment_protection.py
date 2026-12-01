@@ -51,6 +51,8 @@ def run():
     # Illustrate dependence on waveform using fixed-field model only.
     dec=integrate(m,2500,.1);fine=integrate(m,2500,.1,dt=.00005)
     assert abs(dec['max_progress']-fine['max_progress'])<.001
+    assert (dec['trip_s'] is None)==(fine['trip_s'] is None)
+    if dec['trip_s'] is not None: assert abs(dec['trip_s']-fine['trip_s'])<1e-5
     gen_initial=fixed_field(m,0.);gen_fixed_inf=current_a(m['base_mva'],m['voltage_kv'])/m['xd']
     # UPS values are discrete capability table entries, NOT guaranteed minima or a waveform.
     samples=[dict(time_ms=t,normal_a=n,battery_a=b,normal_above_illustrative_pickup=n>2500,battery_above_illustrative_pickup=b>2500) for t,n,b in zip(u['inverter_3ph_bypass_unavailable']['time_ms'],u['inverter_3ph_bypass_unavailable']['normal_a'],u['inverter_3ph_bypass_unavailable']['battery_a'])]
