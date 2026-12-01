@@ -1,0 +1,569 @@
+{
+  "run": 46769209301,
+  "job": 143077967981,
+  "tested_commit": "46f3a397d862d762d2f88f8617f6342ae924957a",
+  "classification": "load-flow numerical verification passed; fault benchmark 15/18; overall workflow failed",
+  "distribution": {
+    "classification": "synthetic steady-state capacity and robustness screen only",
+    "baseline": {
+      "outage": null,
+      "phase": "normal",
+      "tap": 0,
+      "grid_vm": 1,
+      "cooling_mw_per_block": 0.34,
+      "served_it_mw": 24,
+      "unserved_it_mw": 0,
+      "ups_loss_mw": 0.9221183800623045,
+      "converged": true,
+      "p_balance_mw": -2.103839324973933e-11,
+      "q_balance_mvar": -8.047695843060865e-11,
+      "min_vm_pu": 0.976488479122043,
+      "min_bus": "B04-A-LV",
+      "max_vm_pu": 1,
+      "max_trafo_pct": 40.735767557362806,
+      "max_line_pct": 14.699253978049711,
+      "above_90pct_target": false,
+      "load_mw": 31.162118380062306,
+      "source_mw": 31.369543724851834,
+      "source_mvar": 8.830033517771607,
+      "network_loss_mw": 0.20742534481056574,
+      "flags": []
+    },
+    "restored_summary": {
+      "states": 72,
+      "converged": 72,
+      "flagged": 2,
+      "voltage_violations": 2,
+      "overloads": 0,
+      "above_90pct_target": 0,
+      "balance_violations": 0,
+      "max_balance_residual": 3.2947564676533148e-9,
+      "worst_voltage": {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "phase": "restored",
+        "tap": 0,
+        "grid_vm": 1,
+        "cooling_mw_per_block": 0.34,
+        "served_it_mw": 24,
+        "unserved_it_mw": 0,
+        "ups_loss_mw": 1.2100840336134482,
+        "converged": true,
+        "p_balance_mw": 4.401590203428896e-12,
+        "q_balance_mvar": 3.055333763768431e-12,
+        "min_vm_pu": 0.9454366454115389,
+        "min_bus": "B06-B-LV",
+        "max_vm_pu": 1,
+        "max_trafo_pct": 84.91504287126126,
+        "max_line_pct": 30.641076787476752,
+        "above_90pct_target": false,
+        "load_mw": 31.45008403361345,
+        "source_mw": 31.90074431523201,
+        "source_mvar": 11.663311410859878,
+        "network_loss_mw": 0.45066028161415894,
+        "flags": [
+          "voltage"
+        ]
+      },
+      "highest_loading": {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "phase": "restored",
+        "tap": 0,
+        "grid_vm": 1,
+        "cooling_mw_per_block": 0.34,
+        "served_it_mw": 24,
+        "unserved_it_mw": 0,
+        "ups_loss_mw": 1.2100840336134482,
+        "converged": true,
+        "p_balance_mw": 4.401590203428896e-12,
+        "q_balance_mvar": 3.055333763768431e-12,
+        "min_vm_pu": 0.9454366454115389,
+        "min_bus": "B06-B-LV",
+        "max_vm_pu": 1,
+        "max_trafo_pct": 84.91504287126126,
+        "max_line_pct": 30.641076787476752,
+        "above_90pct_target": false,
+        "load_mw": 31.45008403361345,
+        "source_mw": 31.90074431523201,
+        "source_mvar": 11.663311410859878,
+        "network_loss_mw": 0.45066028161415894,
+        "flags": [
+          "voltage"
+        ]
+      }
+    },
+    "sweep_summary": {
+      "states": 81,
+      "converged": 81,
+      "flagged": 29,
+      "voltage_violations": 29,
+      "overloads": 0,
+      "above_90pct_target": 5,
+      "balance_violations": 0,
+      "max_balance_residual": 1.7830001919350025e-8,
+      "worst_voltage": {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "phase": "restored",
+        "tap": 1,
+        "grid_vm": 0.98,
+        "cooling_mw_per_block": 0.40800000000000003,
+        "served_it_mw": 24,
+        "unserved_it_mw": 0,
+        "ups_loss_mw": 1.2100840336134482,
+        "converged": true,
+        "p_balance_mw": -4.118927421359331e-12,
+        "q_balance_mvar": -1.2529532966709667e-11,
+        "min_vm_pu": 0.8931002703276634,
+        "min_bus": "B08-B-LV",
+        "max_vm_pu": 0.98,
+        "max_trafo_pct": 93.17564764738435,
+        "max_line_pct": 33.62186578195604,
+        "above_90pct_target": true,
+        "load_mw": 32.53808403361345,
+        "source_mw": 33.08069036576609,
+        "source_mvar": 13.245759719416,
+        "network_loss_mw": 0.542606332156756,
+        "flags": [
+          "voltage"
+        ],
+        "cooling_factor": 1.2
+      },
+      "highest_loading": {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "phase": "restored",
+        "tap": 1,
+        "grid_vm": 0.98,
+        "cooling_mw_per_block": 0.40800000000000003,
+        "served_it_mw": 24,
+        "unserved_it_mw": 0,
+        "ups_loss_mw": 1.2100840336134482,
+        "converged": true,
+        "p_balance_mw": -4.118927421359331e-12,
+        "q_balance_mvar": -1.2529532966709667e-11,
+        "min_vm_pu": 0.8931002703276634,
+        "min_bus": "B08-B-LV",
+        "max_vm_pu": 0.98,
+        "max_trafo_pct": 93.17564764738435,
+        "max_line_pct": 33.62186578195604,
+        "above_90pct_target": true,
+        "load_mw": 32.53808403361345,
+        "source_mw": 33.08069036576609,
+        "source_mvar": 13.245759719416,
+        "network_loss_mw": 0.542606332156756,
+        "flags": [
+          "voltage"
+        ],
+        "cooling_factor": 1.2
+      }
+    },
+    "by_tap": {
+      "0": {
+        "states": 27,
+        "converged": 27,
+        "flagged": 9,
+        "voltage_violations": 9,
+        "overloads": 0,
+        "above_90pct_target": 1,
+        "balance_violations": 0,
+        "max_balance_residual": 5.7171973821823485e-9,
+        "worst_voltage": {
+          "outage": [
+            "mv_bus",
+            "A"
+          ],
+          "phase": "restored",
+          "tap": 0,
+          "grid_vm": 0.98,
+          "cooling_mw_per_block": 0.40800000000000003,
+          "served_it_mw": 24,
+          "unserved_it_mw": 0,
+          "ups_loss_mw": 1.2100840336134482,
+          "converged": true,
+          "p_balance_mw": -1.1787903986260062e-11,
+          "q_balance_mvar": -6.021849685566849e-12,
+          "min_vm_pu": 0.9195102006107742,
+          "min_bus": "B08-B-LV",
+          "max_vm_pu": 0.98,
+          "max_trafo_pct": 90.49948118744,
+          "max_line_pct": 32.656187390688004,
+          "above_90pct_target": true,
+          "load_mw": 32.53808403361345,
+          "source_mw": 33.04996878955128,
+          "source_mvar": 12.893087652726887,
+          "network_loss_mw": 0.511884755949616,
+          "flags": [
+            "voltage"
+          ],
+          "cooling_factor": 1.2
+        },
+        "highest_loading": {
+          "outage": [
+            "mv_bus",
+            "A"
+          ],
+          "phase": "restored",
+          "tap": 0,
+          "grid_vm": 0.98,
+          "cooling_mw_per_block": 0.40800000000000003,
+          "served_it_mw": 24,
+          "unserved_it_mw": 0,
+          "ups_loss_mw": 1.2100840336134482,
+          "converged": true,
+          "p_balance_mw": -1.1787903986260062e-11,
+          "q_balance_mvar": -6.021849685566849e-12,
+          "min_vm_pu": 0.9195102006107742,
+          "min_bus": "B08-B-LV",
+          "max_vm_pu": 0.98,
+          "max_trafo_pct": 90.49948118744,
+          "max_line_pct": 32.656187390688004,
+          "above_90pct_target": true,
+          "load_mw": 32.53808403361345,
+          "source_mw": 33.04996878955128,
+          "source_mvar": 12.893087652726887,
+          "network_loss_mw": 0.511884755949616,
+          "flags": [
+            "voltage"
+          ],
+          "cooling_factor": 1.2
+        }
+      },
+      "1": {
+        "states": 27,
+        "converged": 27,
+        "flagged": 19,
+        "voltage_violations": 19,
+        "overloads": 0,
+        "above_90pct_target": 3,
+        "balance_violations": 0,
+        "max_balance_residual": 1.7830001919350025e-8,
+        "worst_voltage": {
+          "outage": [
+            "mv_bus",
+            "A"
+          ],
+          "phase": "restored",
+          "tap": 1,
+          "grid_vm": 0.98,
+          "cooling_mw_per_block": 0.40800000000000003,
+          "served_it_mw": 24,
+          "unserved_it_mw": 0,
+          "ups_loss_mw": 1.2100840336134482,
+          "converged": true,
+          "p_balance_mw": -4.118927421359331e-12,
+          "q_balance_mvar": -1.2529532966709667e-11,
+          "min_vm_pu": 0.8931002703276634,
+          "min_bus": "B08-B-LV",
+          "max_vm_pu": 0.98,
+          "max_trafo_pct": 93.17564764738435,
+          "max_line_pct": 33.62186578195604,
+          "above_90pct_target": true,
+          "load_mw": 32.53808403361345,
+          "source_mw": 33.08069036576609,
+          "source_mvar": 13.245759719416,
+          "network_loss_mw": 0.542606332156756,
+          "flags": [
+            "voltage"
+          ],
+          "cooling_factor": 1.2
+        },
+        "highest_loading": {
+          "outage": [
+            "mv_bus",
+            "A"
+          ],
+          "phase": "restored",
+          "tap": 1,
+          "grid_vm": 0.98,
+          "cooling_mw_per_block": 0.40800000000000003,
+          "served_it_mw": 24,
+          "unserved_it_mw": 0,
+          "ups_loss_mw": 1.2100840336134482,
+          "converged": true,
+          "p_balance_mw": -4.118927421359331e-12,
+          "q_balance_mvar": -1.2529532966709667e-11,
+          "min_vm_pu": 0.8931002703276634,
+          "min_bus": "B08-B-LV",
+          "max_vm_pu": 0.98,
+          "max_trafo_pct": 93.17564764738435,
+          "max_line_pct": 33.62186578195604,
+          "above_90pct_target": true,
+          "load_mw": 32.53808403361345,
+          "source_mw": 33.08069036576609,
+          "source_mvar": 13.245759719416,
+          "network_loss_mw": 0.542606332156756,
+          "flags": [
+            "voltage"
+          ],
+          "cooling_factor": 1.2
+        }
+      },
+      "-1": {
+        "states": 27,
+        "converged": 27,
+        "flagged": 1,
+        "voltage_violations": 1,
+        "overloads": 0,
+        "above_90pct_target": 1,
+        "balance_violations": 0,
+        "max_balance_residual": 4.298824407555912e-9,
+        "worst_voltage": {
+          "outage": [
+            "mv_bus",
+            "A"
+          ],
+          "phase": "restored",
+          "tap": -1,
+          "grid_vm": 0.98,
+          "cooling_mw_per_block": 0.40800000000000003,
+          "served_it_mw": 24,
+          "unserved_it_mw": 0,
+          "ups_loss_mw": 1.2100840336134482,
+          "converged": true,
+          "p_balance_mw": -1.28961064049804e-9,
+          "q_balance_mvar": -4.298824407555912e-9,
+          "min_vm_pu": 0.9470498423481288,
+          "min_bus": "B01-B-LV",
+          "max_vm_pu": 0.98,
+          "max_trafo_pct": 90.1208312978101,
+          "max_line_pct": 31.70656503389358,
+          "above_90pct_target": true,
+          "load_mw": 32.53808403361345,
+          "source_mw": 33.02063104006166,
+          "source_mvar": 12.556301403679454,
+          "network_loss_mw": 0.4825470077378182,
+          "flags": [
+            "voltage"
+          ],
+          "cooling_factor": 1.2
+        },
+        "highest_loading": {
+          "outage": [
+            "mv_bus",
+            "A"
+          ],
+          "phase": "restored",
+          "tap": -1,
+          "grid_vm": 0.98,
+          "cooling_mw_per_block": 0.40800000000000003,
+          "served_it_mw": 24,
+          "unserved_it_mw": 0,
+          "ups_loss_mw": 1.2100840336134482,
+          "converged": true,
+          "p_balance_mw": -1.28961064049804e-9,
+          "q_balance_mvar": -4.298824407555912e-9,
+          "min_vm_pu": 0.9470498423481288,
+          "min_bus": "B01-B-LV",
+          "max_vm_pu": 0.98,
+          "max_trafo_pct": 90.1208312978101,
+          "max_line_pct": 31.70656503389358,
+          "above_90pct_target": true,
+          "load_mw": 32.53808403361345,
+          "source_mw": 33.02063104006166,
+          "source_mvar": 12.556301403679454,
+          "network_loss_mw": 0.4825470077378182,
+          "flags": [
+            "voltage"
+          ],
+          "cooling_factor": 1.2
+        }
+      }
+    }
+  },
+  "fault": {
+    "classification": "synthetic utility-only initial symmetrical 3ph benchmark; not campus equipment duty",
+    "rows": [
+      {
+        "outage": null,
+        "case": "max",
+        "bus": "MV-A",
+        "native_ka": 9.649611639801641,
+        "reference_ka": 9.649611639801583,
+        "relative_error": 6.0748326345508365e-15
+      },
+      {
+        "outage": null,
+        "case": "max",
+        "bus": "B01-A-MV",
+        "native_ka": 9.24091967533088,
+        "reference_ka": 9.240919675330817,
+        "relative_error": 6.920182023562466e-15
+      },
+      {
+        "outage": null,
+        "case": "max",
+        "bus": "B01-A-LV",
+        "native_ka": 57.4155500645424,
+        "reference_ka": 57.41555006454237,
+        "relative_error": 4.950176284726768e-16
+      },
+      {
+        "outage": null,
+        "case": "min",
+        "bus": "MV-A",
+        "native_ka": 7.874927649776995,
+        "reference_ka": 7.874927649776938,
+        "relative_error": 7.33106383296657e-15
+      },
+      {
+        "outage": null,
+        "case": "min",
+        "bus": "B01-A-MV",
+        "native_ka": 7.556684676523355,
+        "reference_ka": 7.55668467652331,
+        "relative_error": 5.994308528637288e-15
+      },
+      {
+        "outage": null,
+        "case": "min",
+        "bus": "B01-A-LV",
+        "native_ka": 46.69722612308871,
+        "reference_ka": 49.291516463260265,
+        "relative_error": 0.052631578947367634
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "max",
+        "bus": "MV-B",
+        "native_ka": 9.64961163980148,
+        "reference_ka": 9.649611639801583,
+        "relative_error": 1.0676978569816621e-14
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "max",
+        "bus": "B01-B-MV",
+        "native_ka": 9.24091967533071,
+        "reference_ka": 9.240919675330817,
+        "relative_error": 1.1533636705937443e-14
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "max",
+        "bus": "B01-B-LV",
+        "native_ka": 57.41555006454226,
+        "reference_ka": 57.41555006454237,
+        "relative_error": 1.980070513890707e-15
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "min",
+        "bus": "MV-B",
+        "native_ka": 7.874927649776903,
+        "reference_ka": 7.874927649776938,
+        "relative_error": 4.398638299779942e-15
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "min",
+        "bus": "B01-B-MV",
+        "native_ka": 7.556684676523284,
+        "reference_ka": 7.55668467652331,
+        "relative_error": 3.4085283790290464e-15
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "min",
+        "bus": "B01-B-LV",
+        "native_ka": 46.69722612308866,
+        "reference_ka": 49.291516463260265,
+        "relative_error": 0.05263157894736864
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "max",
+        "bus": "MV-B",
+        "native_ka": 9.649611639801641,
+        "reference_ka": 9.649611639801583,
+        "relative_error": 6.0748326345508365e-15
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "max",
+        "bus": "B01-B-MV",
+        "native_ka": 9.24091967533088,
+        "reference_ka": 9.240919675330817,
+        "relative_error": 6.920182023562466e-15
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "max",
+        "bus": "B01-B-LV",
+        "native_ka": 57.4155500645424,
+        "reference_ka": 57.41555006454237,
+        "relative_error": 4.950176284726768e-16
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "min",
+        "bus": "MV-B",
+        "native_ka": 7.874927649776935,
+        "reference_ka": 7.874927649776938,
+        "relative_error": 3.383567922907648e-16
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "min",
+        "bus": "B01-B-MV",
+        "native_ka": 7.556684676523299,
+        "reference_ka": 7.55668467652331,
+        "relative_error": 1.4104255361499503e-15
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "min",
+        "bus": "B01-B-LV",
+        "native_ka": 46.69722612308866,
+        "reference_ka": 49.291516463260265,
+        "relative_error": 0.05263157894736864
+      }
+    ],
+    "max_relative_error": 0.05263157894736864
+  }
+}

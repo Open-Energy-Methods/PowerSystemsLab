@@ -29,7 +29,7 @@ def independent(a,level,case,temp=90):
         z+=complex(r,f['x_ohm_per_km'])*f['length_km']*a['base_mva']/kv**2
     if level=='lv':
         z+=ztrafo(a,a['lv_transformer'],case);kv=a['lv_transformer']['lv_kv']
-    c=1.1 if case=='max' else (.95 if level=='lv' else 1.)
+    c=1.1 if case=='max' else (.90 if level=='lv' else 1.)
     return c*a['base_mva']/(math.sqrt(3)*kv*abs(z))
 
 def main():

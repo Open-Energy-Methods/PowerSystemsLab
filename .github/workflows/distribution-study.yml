@@ -24,6 +24,8 @@ jobs:
         if: always()
       - run: python work-samples/mission-critical-grid/topology_resilience.py
         if: always()
+      - run: python work-samples/mission-critical-grid/equipment_protection.py
+        if: always()
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -32,4 +34,5 @@ jobs:
             distribution-study.json
             utility-fault-screen.json
             topology-resilience.json
+            equipment-protection-screen.json
             distribution-environment.txt
