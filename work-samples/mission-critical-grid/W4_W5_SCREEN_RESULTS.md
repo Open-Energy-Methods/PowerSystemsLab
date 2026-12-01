@@ -1,0 +1,10 @@
+# Equipment and protection screening results
+[Native calculation steps](https://github.com/Open-Energy-Methods/PowerSystemsLab/actions/runs/46769925809) passed; overall run failed due to exact-equality assertion on numerical event times. Subsequent corrected unit-test step passed in run 46770023874; full run pending at record creation. [Archived outputs](W4_W5_NATIVE_RESULTS.json), [protocol](W4_W5_SCREEN_PROTOCOL.md). No settings or equipment approval.
+
+Utility-only max/min initial symmetrical 3ph current at main MV bus 9.649612/7.874928 kA, feeder end 9.240920/7.556685 kA, LV transformer terminals 57.415550/46.697226 kA. 18 native vs independent checks pass 1% criterion, max relative discrepancy 1.1534e-14. Source-code convention fixes recorded in run history. This does not independently establish normative compliance.
+
+40 MVA/20 kV rated current 1154.7 A, 2.5 MVA/400 V 3608.44 A. 630 A MV catalogue candidate excluded; hypothetical 1250/1600 A and 4000/5000 A LV frame classes clear nameplate-only thresholds. Hypothetical 50 kA below prospective LV initial current, 65/85 kA above; not breaking-duty assessment.
+
+Generic same-current radial relay pair (2500 A pickup, .1/.2 TMS): interval at 40 kA 0.245536 s below illustrative .3 s; not a valid campus setting. Fixed-field no-load LV804W generator illustration: initial 35.633 kA, asymptote 1.833 kA vs published separate-excitation sustained 17.703 kA. Constant initial current relay time .256518 s; integrated decay .535216856 s at .1 ms and .535216839 s at .05 ms. No validated excitation dynamics. Galaxy VX 1500 kVA/400 V nominal output 2165.06 A, published battery capability 2160 A at 500 ms, 1 s, 5 s; below illustrative 2500 A pickup. Capability points not minimum fault guarantee, continuous waveform or actual relay operation. Distinct electrical locations and source models; never add currents or treat them as equivalent duties.
+
+Next: actual equipment data and derating, selectivity tables with exact trip units, through-device branch currents in each mode, earth faults and source grounding, thermal/peak/breaking duties, voltage regulation options. W4/W5 open.

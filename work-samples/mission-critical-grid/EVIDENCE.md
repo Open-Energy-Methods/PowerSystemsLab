@@ -21,3 +21,5 @@ This folder is the work-sample entry point, not evidence of completed studies. R
 Shared native evidence: [fault and relay qualification run](https://github.com/Open-Energy-Methods/PowerSystemsLab/actions/runs/45723843118). See [representative generator data](W4_GENERATOR_DATA.md) for the fixed-field limitation.
 
 LR0 literature-driven sensitivity: [design basis and results](LR0_DESIGN_SENSITIVITY.md). Original v0.1 results retained. 42 steady-state cases passed; narrow voltage margin requires additional robustness study. No equipment qualification or service continuity claim.
+
+Application-focused extension: [68-bus study protocol](DISTRIBUTION_STUDY_PROTOCOL.md), [run history](DISTRIBUTION_RUN_HISTORY.md), [W4/W5 results](W4_W5_SCREEN_RESULTS.md). Numerical load-flow gate passed for 153 states; 2 nominal contingency voltage failures and 29 sweep voltage failures retained. Utility-only initial symmetrical 3ph comparisons 18/18 passed. Generic equipment/protection screen executed; not actual breaker duty or settings. W6 Boolean connectivity 2485 double-outage pairs, no probabilities. Overall integrated design gates open.
