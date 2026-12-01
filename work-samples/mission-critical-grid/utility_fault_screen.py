@@ -15,20 +15,20 @@ def zsource(a,case):
     rx=a['grid']['rx'];x=z/math.sqrt(1+rx*rx)
     return complex(rx*x,x)
 
-def ztrafo(a,t):
+def ztrafo(a,t,case):
     r=t['vkr_percent']/100; x=math.sqrt((t['vk_percent']/100)**2-r*r)
-    kt=.95*1.1/(1+.6*x)
+    kt=.95*1.1/(1+.6*x) if case=='max' else 1.
     return kt*complex(r,x)*a['base_mva']/t['mva']
 
 def independent(a,level,case,temp=90):
     # All transformer nominal ratios match bus voltage bases, no taps in SC cases.
-    z=zsource(a,case)+ztrafo(a,a['hv_transformer'])
+    z=zsource(a,case)+ztrafo(a,a['hv_transformer'],case)
     kv=a['hv_transformer']['lv_kv']
     if level in ('feeder','lv'):
         f=a['mv_feeder'];r=f['r_ohm_per_km']*(1+.004*(temp-20)) if case=='min' else f['r_ohm_per_km']
         z+=complex(r,f['x_ohm_per_km'])*f['length_km']*a['base_mva']/kv**2
     if level=='lv':
-        z+=ztrafo(a,a['lv_transformer']);kv=a['lv_transformer']['lv_kv']
+        z+=ztrafo(a,a['lv_transformer'],case);kv=a['lv_transformer']['lv_kv']
     c=1.1 if case=='max' else (.95 if level=='lv' else 1.)
     return c*a['base_mva']/(math.sqrt(3)*kv*abs(z))
 

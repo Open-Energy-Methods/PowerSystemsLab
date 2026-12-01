@@ -50,7 +50,7 @@ def network(a,outage=None,phase='restored',tap=0):
 def solve(a,outage=None,phase='restored',tap=0):
     n,frac,live,ul=network(a,outage,phase,tap)
     base=dict(outage=outage,phase=phase if outage else 'normal',tap=tap,grid_vm=a['grid']['vm_pu'],cooling_mw_per_block=a['cooling_mw_per_block'],served_it_mw=sum(frac)*a['it_mw_per_block'],unserved_it_mw=(a['blocks']-sum(frac))*a['it_mw_per_block'],ups_loss_mw=ul)
-    try: pp.runpp(n,algorithm='nr',calculate_voltage_angles=True,numba=False,tolerance_mva=1e-8)
+    try: pp.runpp(n,algorithm='nr',calculate_voltage_angles=True,numba=False,tolerance_mva=1e-10)
     except pp.LoadflowNotConverged: return dict(base,converged=False,flags=['nonconvergence'])
     v=n.res_bus.loc[sorted(live),'vm_pu'];t=n.res_trafo.loc[n.trafo.in_service,'loading_percent'];f=n.res_line.loc[n.line.in_service,'loading_percent']
     assert all(math.isfinite(x) for x in [*v,*t,*f])

@@ -1,0 +1,19 @@
+# MissionCriticalGrid — engineering work sample
+Independent AI-assisted educational case study of a synthetic 24 MW IT campus, 110/20/0.4 kV. Not affiliated with a client, consultancy, or operating facility; not a construction design.
+
+## Scope and evidence
+- 38-bus reference network: 41 single-component outages, 124 solved states. [Native evidence](W3_NATIVE_EVIDENCE.md).
+- Manufacturer-based UPS efficiency update: 42 steady states passed the predefined capacity screen; worst restored voltage 0.950815 pu. [Evidence](LR0_DESIGN_SENSITIVITY.md).
+- Expanded model: 68 buses, 34 transformers, 32 MV feeders and 32 equivalent loads. All LV transformer paths represented. [Study protocol](DISTRIBUTION_STUDY_PROTOCOL.md).
+- Independent AC solver and historical CT158/cable benchmarks: [shared verified engineering methods](https://github.com/Open-Energy-Methods/PowerSystemsLab/pull/2).
+- Double-outage Boolean screen: 71 singles and 2485 pairs; 128 pairs disconnect one 1.5 MW IT block, nine disconnect all 24 MW. No reliability probability or continuity claim. [Evidence](W6_TOPOLOGY_SCREEN.md).
+
+## Engineering decisions
+The 38-bus result concealed the impact of missing downstream transformer losses. The expanded model's diagnostic run found 0.945437 pu following MV-section outage at nominal input, below assumed 0.95 threshold; 2 of 72 nominal/restored cases violate voltage. The 81-case sweep over upstream voltage, cooling and fixed synthetic tap positions produced 29 voltage violations. At tap -1: 1/27 violations, neutral: 9/27, +1: 19/27. Fixed ratio change is a promising option, not a qualified tap-control design. All 153 states converged, but one case missed the strict power-balance threshold; numerical verification remains open. Initial max fault checks agreed; min reference corrected after source-code inspection and rerun pending. [Run history](DISTRIBUTION_RUN_HISTORY.md), [diagnostic evidence](DISTRIBUTION_DIAGNOSTIC_RESULTS.json).
+
+Continuous-current screening rejects 630 A MV switchgear for full 40 MVA transformer-rated 20 kV incomer (1154.7 A). UPS, generator and utility fault characteristics differ; prospective initial current alone cannot establish protection coordination. Exact equipment data, sequence networks, actual cable and breaker duty, source-dependent coordination and current standards review remain required. No settings selected.
+
+## Recommendations
+Investigate voltage regulation and transformer/cable impedance alternatives; compare load-dependent UPS conversion losses and cooling demand; assess protection under each supply mode, verify equipment and transfer constraints; extend reliability assessment with common-cause failures and battery/generator/cooling service limits. Do not equate converged power flows with service continuity or certified resilience.
+
+The historical numerical checks and the topology screen are usable as a portfolio of engineering methods. Further numerical review is required for the expanded case. No native commercial software, hardware validation, standards compliance or engineering certification claimed.

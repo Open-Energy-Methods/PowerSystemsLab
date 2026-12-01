@@ -1,10 +1,10 @@
 # MissionCriticalGrid — electrical infrastructure engineering work sample
 
-**Status: preliminary analytical screening. Not application-ready as a completed engineering study.**
+**Status: ongoing educational engineering work sample. Verified preliminary studies and explicit open design/verification issues. Not a completed or approved design.**
 
 Independent educational case study of a synthetic 110/20/0.4 kV data-centre campus. No affiliation with a consultancy, operator or client. The design is not approved, certified or suitable for construction. The long-term PowerSystemsLab curriculum is independent of this work sample.
 
-Start with [design basis](../../applications/mission-critical-grid/DESIGN_BASIS.md), [preliminary results](PRELIMINARY_SCREEN.md), [study plan](STUDY_PLAN.md) and [evidence register](EVIDENCE.md). The public work sample will link to qualified shared methods instead of duplicating code.
+Start with [engineering work-sample brief](WORK_SAMPLE.md), [design basis](../../applications/mission-critical-grid/DESIGN_BASIS.md), [preliminary results](PRELIMINARY_SCREEN.md), [study plan](STUDY_PLAN.md) and [evidence register](EVIDENCE.md). The public work sample will link to qualified shared methods instead of duplicating code.
 
 ## Reference topology (conceptual; not an engineering SLD)
 
@@ -31,7 +31,10 @@ Switches, breakers, cooling feeders, earthing and protection are omitted in this
 
 ## Reproduce
 ```sh
-python work-samples/mission-critical-grid/screening.py
+python -m pip install pandapower==3.5.6
 python -m unittest discover -s work-samples/mission-critical-grid -v
+python work-samples/mission-critical-grid/distribution_study.py
+python work-samples/mission-critical-grid/utility_fault_screen.py
+python work-samples/mission-critical-grid/topology_resilience.py
 ```
-The reference calculation was AI-assisted and locally tested. Results below are not a pandapower, PowerFactory or PSCAD simulation.
+AI-assisted research and implementation, independently reviewable. Native pandapower results are linked from the brief. No PowerFactory/PSCAD native work-sample results claimed.
