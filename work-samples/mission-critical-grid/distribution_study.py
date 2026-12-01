@@ -57,17 +57,18 @@ def solve(a,outage=None,phase='restored',tap=0):
     pl=float(n.res_load.p_mw.sum());ql=float(n.res_load.q_mvar.sum())
     ps=float(n.res_ext_grid.p_mw.sum());qs=float(n.res_ext_grid.q_mvar.sum())
     lp=float(n.res_line.pl_mw.sum()+n.res_trafo.pl_mw.sum());lq=float(n.res_line.ql_mvar.sum()+n.res_trafo.ql_mvar.sum())
-    assert abs(ps-pl-lp)<1e-6 and abs(qs-ql-lq)<1e-6
+    p_res=ps-pl-lp; q_res=qs-ql-lq
     flags=[]
+    if max(abs(p_res),abs(q_res))>=1e-6: flags.append('power balance')
     if v.min()<.95 or v.max()>1.05:flags.append('voltage')
     if t.max()>100:flags.append('transformer overload')
     if f.max()>100:flags.append('feeder overload')
     if base['unserved_it_mw']>1e-9:flags.append('unserved IT')
-    return dict(base,converged=True,min_vm_pu=float(v.min()),min_bus=str(n.bus.at[v.idxmin(),'name']),max_vm_pu=float(v.max()),max_trafo_pct=float(t.max()),max_line_pct=float(f.max()),above_90pct_target=bool(t.max()>90),load_mw=pl,source_mw=ps,source_mvar=qs,network_loss_mw=lp,flags=flags)
+    return dict(base,converged=True,p_balance_mw=p_res,q_balance_mvar=q_res,min_vm_pu=float(v.min()),min_bus=str(n.bus.at[v.idxmin(),'name']),max_vm_pu=float(v.max()),max_trafo_pct=float(t.max()),max_line_pct=float(f.max()),above_90pct_target=bool(t.max()>90),load_mw=pl,source_mw=ps,source_mvar=qs,network_loss_mw=lp,flags=flags)
 
 def summary(rows):
     live=[r for r in rows if r['converged']]
-    return dict(states=len(rows),converged=len(live),flagged=sum(bool(r['flags']) for r in rows),voltage_violations=sum('voltage' in r['flags'] for r in rows),overloads=sum(any('overload' in f for f in r['flags']) for r in rows),above_90pct_target=sum(r['above_90pct_target'] for r in live),worst_voltage=min(live,key=lambda r:r['min_vm_pu']) if live else None,highest_loading=max(live,key=lambda r:r['max_trafo_pct']) if live else None)
+    return dict(states=len(rows),converged=len(live),flagged=sum(bool(r['flags']) for r in rows),voltage_violations=sum('voltage' in r['flags'] for r in rows),overloads=sum(any('overload' in f for f in r['flags']) for r in rows),above_90pct_target=sum(r['above_90pct_target'] for r in live),balance_violations=sum('power balance' in r['flags'] for r in rows),max_balance_residual=max((max(abs(r['p_balance_mw']),abs(r['q_balance_mvar'])) for r in live),default=0),worst_voltage=min(live,key=lambda r:r['min_vm_pu']) if live else None,highest_loading=max(live,key=lambda r:r['max_trafo_pct']) if live else None)
 
 def main():
     a=inputs(); inv=outages(a)
@@ -85,4 +86,7 @@ def main():
     assert len(restored)==72 and len(sweep)==81
     Path('distribution-study.json').write_text(json.dumps(data,indent=2,allow_nan=False)+'\n')
     print(json.dumps({k:v for k,v in data.items() if k not in ('restored','sweep')},indent=2,allow_nan=False))
+    for r in restored+sweep:
+        if 'power balance' in r['flags'] or not r['converged']: print('FAILED_NUMERICAL_CASE',json.dumps(r,allow_nan=False))
+    assert all(r['converged'] and 'power balance' not in r['flags'] for r in restored+sweep), 'numerical failures retained in JSON'
 if __name__=='__main__':main()

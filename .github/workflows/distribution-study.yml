@@ -21,6 +21,9 @@ jobs:
       - run: python -m unittest discover -s work-samples/mission-critical-grid -v
       - run: python work-samples/mission-critical-grid/distribution_study.py
       - run: python work-samples/mission-critical-grid/utility_fault_screen.py
+        if: always()
+      - run: python work-samples/mission-critical-grid/topology_resilience.py
+        if: always()
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -28,4 +31,5 @@ jobs:
           path: |
             distribution-study.json
             utility-fault-screen.json
+            topology-resilience.json
             distribution-environment.txt

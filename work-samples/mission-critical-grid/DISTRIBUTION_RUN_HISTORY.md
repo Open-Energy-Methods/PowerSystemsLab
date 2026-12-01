@@ -1,0 +1,2 @@
+# Distribution study run history
+- [Run 46768016474](https://github.com/Open-Energy-Methods/PowerSystemsLab/actions/runs/46768016474), tested head 6a6b4de3ffec523b9a7dec9093b561d809eae71d: 16/16 unit tests passed; the sweep stopped at the 1e-6 MW/Mvar power-balance assertion. Fault screen not executed. No state results published. Preserve failure. Revision records P/Q residuals and failed state details, writes all results before failing; same threshold. Fault and topology screens run separately even if load-flow sweep fails.
