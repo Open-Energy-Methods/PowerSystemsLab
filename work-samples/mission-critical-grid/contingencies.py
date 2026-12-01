@@ -42,8 +42,8 @@ def reachable(n):
             seen.add(other);queue.append(other)
     return seen
 
-def case_network(a, outage=None, phase='normal'):
-    n=build(a)
+def case_network(a, outage=None, phase='normal', builder=build):
+    n=builder(a)
     coupler=index(n.switch,'MV coupler')
     if outage:
         kind,key=outage
@@ -59,7 +59,7 @@ def case_network(a, outage=None, phase='normal'):
                 n.line.loc[n.line.from_bus.eq(bus)|n.line.to_bus.eq(bus),'in_service']=False
                 n.trafo.loc[n.trafo.lv_bus.eq(bus)|n.trafo.hv_bus.eq(bus),'in_service']=False
         elif kind=='feeder': available(n,'line',key)
-        elif kind=='lv_transformer': available(n,'trafo',f'T-B01-{key}')
+        elif kind=='lv_transformer': available(n,'trafo',f'T-{key}' if key.startswith('B') else f'T-B01-{key}')
         elif kind=='coupler': n.switch.at[coupler,'closed']=False
         else: raise ValueError(kind)
         if phase=='restored' and kind in ('source','hv_transformer'):
