@@ -1,0 +1,347 @@
+{
+  "run": 46769925809,
+  "job": 143080447309,
+  "tested_head": "1c4a048e4e1fe3129db4966e6187129c0fffc4df",
+  "classification": "successful calculation steps from failed overall workflow; subsequent corrected test step passed",
+  "fault": {
+    "classification": "synthetic utility-only initial symmetrical 3ph benchmark; not campus equipment duty",
+    "rows": [
+      {
+        "outage": null,
+        "case": "max",
+        "bus": "MV-A",
+        "native_ka": 9.649611639801641,
+        "reference_ka": 9.649611639801583,
+        "relative_error": 6.0748326345508365e-15
+      },
+      {
+        "outage": null,
+        "case": "max",
+        "bus": "B01-A-MV",
+        "native_ka": 9.24091967533088,
+        "reference_ka": 9.240919675330817,
+        "relative_error": 6.920182023562466e-15
+      },
+      {
+        "outage": null,
+        "case": "max",
+        "bus": "B01-A-LV",
+        "native_ka": 57.4155500645424,
+        "reference_ka": 57.41555006454237,
+        "relative_error": 4.950176284726768e-16
+      },
+      {
+        "outage": null,
+        "case": "min",
+        "bus": "MV-A",
+        "native_ka": 7.874927649776995,
+        "reference_ka": 7.874927649776938,
+        "relative_error": 7.33106383296657e-15
+      },
+      {
+        "outage": null,
+        "case": "min",
+        "bus": "B01-A-MV",
+        "native_ka": 7.556684676523355,
+        "reference_ka": 7.55668467652331,
+        "relative_error": 5.994308528637288e-15
+      },
+      {
+        "outage": null,
+        "case": "min",
+        "bus": "B01-A-LV",
+        "native_ka": 46.69722612308871,
+        "reference_ka": 46.69722612308867,
+        "relative_error": 9.129571001333428e-16
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "max",
+        "bus": "MV-B",
+        "native_ka": 9.64961163980148,
+        "reference_ka": 9.649611639801583,
+        "relative_error": 1.0676978569816621e-14
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "max",
+        "bus": "B01-B-MV",
+        "native_ka": 9.24091967533071,
+        "reference_ka": 9.240919675330817,
+        "relative_error": 1.1533636705937443e-14
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "max",
+        "bus": "B01-B-LV",
+        "native_ka": 57.41555006454226,
+        "reference_ka": 57.41555006454237,
+        "relative_error": 1.980070513890707e-15
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "min",
+        "bus": "MV-B",
+        "native_ka": 7.874927649776903,
+        "reference_ka": 7.874927649776938,
+        "relative_error": 4.398638299779942e-15
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "min",
+        "bus": "B01-B-MV",
+        "native_ka": 7.556684676523284,
+        "reference_ka": 7.55668467652331,
+        "relative_error": 3.4085283790290464e-15
+      },
+      {
+        "outage": [
+          "hv_transformer",
+          "B"
+        ],
+        "case": "min",
+        "bus": "B01-B-LV",
+        "native_ka": 46.69722612308866,
+        "reference_ka": 46.69722612308867,
+        "relative_error": 1.5215951668889046e-16
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "max",
+        "bus": "MV-B",
+        "native_ka": 9.649611639801641,
+        "reference_ka": 9.649611639801583,
+        "relative_error": 6.0748326345508365e-15
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "max",
+        "bus": "B01-B-MV",
+        "native_ka": 9.24091967533088,
+        "reference_ka": 9.240919675330817,
+        "relative_error": 6.920182023562466e-15
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "max",
+        "bus": "B01-B-LV",
+        "native_ka": 57.4155500645424,
+        "reference_ka": 57.41555006454237,
+        "relative_error": 4.950176284726768e-16
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "min",
+        "bus": "MV-B",
+        "native_ka": 7.874927649776935,
+        "reference_ka": 7.874927649776938,
+        "relative_error": 3.383567922907648e-16
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "min",
+        "bus": "B01-B-MV",
+        "native_ka": 7.556684676523299,
+        "reference_ka": 7.55668467652331,
+        "relative_error": 1.4104255361499503e-15
+      },
+      {
+        "outage": [
+          "mv_bus",
+          "A"
+        ],
+        "case": "min",
+        "bus": "B01-B-LV",
+        "native_ka": 46.69722612308866,
+        "reference_ka": 46.69722612308867,
+        "relative_error": 1.5215951668889046e-16
+      }
+    ],
+    "max_relative_error": 1.1533636705937443e-14
+  },
+  "equipment": {
+    "classification": "educational rating and protection screens; no actual settings or equipment approval",
+    "mv_incomer_a": 1154.7005383792516,
+    "lv_transformer_a": 3608.439182435161,
+    "ups_rated_output_a": 2165.0635094610966,
+    "mv_candidates": [
+      {
+        "rating_a": 630,
+        "margin_a": -524.7005383792516,
+        "passes_nameplate_only": false
+      },
+      {
+        "rating_a": 1250,
+        "margin_a": 95.29946162074839,
+        "passes_nameplate_only": true
+      },
+      {
+        "rating_a": 1600,
+        "margin_a": 445.2994616207484,
+        "passes_nameplate_only": true
+      }
+    ],
+    "lv_frames": [
+      {
+        "rating_a": 3200,
+        "margin_a": -408.439182435161,
+        "passes_nameplate_only": false
+      },
+      {
+        "rating_a": 4000,
+        "margin_a": 391.560817564839,
+        "passes_nameplate_only": true
+      },
+      {
+        "rating_a": 5000,
+        "margin_a": 1391.560817564839,
+        "passes_nameplate_only": true
+      }
+    ],
+    "utility_initial_max_a": 57415.550064542374,
+    "utility_initial_min_a": 46697.226123088665,
+    "lv_fault_rating_screen": [
+      {
+        "hypothetical_rating_ka": 50,
+        "margin_ka": -7.415550064542373,
+        "passes_initial_current_only": false
+      },
+      {
+        "hypothetical_rating_ka": 65,
+        "margin_ka": 7.584449935457627,
+        "passes_initial_current_only": true
+      },
+      {
+        "hypothetical_rating_ka": 85,
+        "margin_ka": 27.584449935457627,
+        "passes_initial_current_only": true
+      }
+    ],
+    "generic_relay_coordination": [
+      {
+        "current_a": 3000,
+        "down_s": 3.832374717591671,
+        "up_s": 7.664749435183342,
+        "interval_s": 3.832374717591671,
+        "meets_assumed_0p3s": true
+      },
+      {
+        "current_a": 5000,
+        "down_s": 1.002902702004684,
+        "up_s": 2.005805404009368,
+        "interval_s": 1.002902702004684,
+        "meets_assumed_0p3s": true
+      },
+      {
+        "current_a": 10000,
+        "down_s": 0.49797561076514024,
+        "up_s": 0.9959512215302805,
+        "interval_s": 0.49797561076514024,
+        "meets_assumed_0p3s": true
+      },
+      {
+        "current_a": 20000,
+        "down_s": 0.3296773617780848,
+        "up_s": 0.6593547235561696,
+        "interval_s": 0.3296773617780848,
+        "meets_assumed_0p3s": true
+      },
+      {
+        "current_a": 40000,
+        "down_s": 0.24553632257721816,
+        "up_s": 0.4910726451544363,
+        "interval_s": 0.24553632257721816,
+        "meets_assumed_0p3s": false
+      }
+    ],
+    "generator": {
+      "initial_a": 35633.336926547214,
+      "fixed_field_asymptote_a": 1832.5716133652854,
+      "oem_sustained_a": 17703,
+      "constant_initial_trip_s": 0.25651792048046845,
+      "fixed_field_integrated": {
+        "trip_s": 0.5352168561786216,
+        "max_progress": 1
+      },
+      "fine_dt_integrated": {
+        "trip_s": 0.5352168387489249,
+        "max_progress": 1
+      }
+    },
+    "ups_discrete_samples": [
+      {
+        "time_ms": 10,
+        "normal_a": 4320,
+        "battery_a": 4320,
+        "normal_above_illustrative_pickup": true,
+        "battery_above_illustrative_pickup": true
+      },
+      {
+        "time_ms": 30,
+        "normal_a": 4320,
+        "battery_a": 4320,
+        "normal_above_illustrative_pickup": true,
+        "battery_above_illustrative_pickup": true
+      },
+      {
+        "time_ms": 100,
+        "normal_a": 4020,
+        "battery_a": 3840,
+        "normal_above_illustrative_pickup": true,
+        "battery_above_illustrative_pickup": true
+      },
+      {
+        "time_ms": 500,
+        "normal_a": 3240,
+        "battery_a": 2160,
+        "normal_above_illustrative_pickup": true,
+        "battery_above_illustrative_pickup": false
+      },
+      {
+        "time_ms": 1000,
+        "normal_a": 3240,
+        "battery_a": 2160,
+        "normal_above_illustrative_pickup": true,
+        "battery_above_illustrative_pickup": false
+      },
+      {
+        "time_ms": 5000,
+        "normal_a": 3240,
+        "battery_a": 2160,
+        "normal_above_illustrative_pickup": true,
+        "battery_above_illustrative_pickup": false
+      }
+    ],
+    "ups_battery_500ms_to_rated_ratio": 0.9976612651596733
+  }
+}

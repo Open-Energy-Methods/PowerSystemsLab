@@ -1,0 +1,25 @@
+# Evidence register
+
+| Claim | Evidence | Status |
+|---|---|---|
+| Preliminary nameplate arithmetic | screening.py, PRELIMINARY_SCREEN.md | local analytical checks passed; review pending |
+| Network solver qualification | W0, PR #2 | initial balanced and synthetic fault benchmarks passed; full W0 open |
+| Equipment selection | W1 | not qualified |
+| Solved AC load flow | W2_NATIVE_EVIDENCE.md | native smoke tests passed; design review open |
+| Contingencies | W3_NATIVE_EVIDENCE.md | 41 outages, 124 states passed capacity screen; no service continuity claim |
+| IEC 60909 faults | shared faultphysics benchmark (PR #2) | five native synthetic benchmark comparisons passed; campus duty model blocked |
+| Selectivity and protection | shared relay benchmark (PR #2) | 11 analytical unit tests passed across faults and relays; generic relay model only; campus settings unqualified |
+| Resilience | W6 | not available |
+| Design alternatives | W7 | not available |
+| PowerFactory cross-check | W8 | not available; licence pending |
+| PSCAD native studies | W9 | not available in this project |
+| Dynamics and thermal continuity | W10 | not available |
+| Consolidated report | W11 | not available |
+
+This folder is the work-sample entry point, not evidence of completed studies. Release a reviewed, immutable version only when the gate requirements are met. Record commits, input hashes, solver settings, reviewer and AI assistance. Keep commercial materials private unless permitted.
+
+Shared native evidence: [fault and relay qualification run](https://github.com/Open-Energy-Methods/PowerSystemsLab/actions/runs/45723843118). See [representative generator data](W4_GENERATOR_DATA.md) for the fixed-field limitation.
+
+LR0 literature-driven sensitivity: [design basis and results](LR0_DESIGN_SENSITIVITY.md). Original v0.1 results retained. 42 steady-state cases passed; narrow voltage margin requires additional robustness study. No equipment qualification or service continuity claim.
+
+Application-focused extension: [68-bus study protocol](DISTRIBUTION_STUDY_PROTOCOL.md), [run history](DISTRIBUTION_RUN_HISTORY.md), [W4/W5 results](W4_W5_SCREEN_RESULTS.md). Numerical load-flow gate passed for 153 states; 2 nominal contingency voltage failures and 29 sweep voltage failures retained. Utility-only initial symmetrical 3ph comparisons 18/18 passed. Generic equipment/protection screen executed; not actual breaker duty or settings. W6 Boolean connectivity 2485 double-outage pairs, no probabilities. Overall integrated design gates open.

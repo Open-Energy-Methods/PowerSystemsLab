@@ -1,0 +1,346 @@
+{
+  "run": 46771090962,
+  "job": 143084472823,
+  "tested_head": "e30c8be278cd445c18b34a0b5e42cd76a34040c5",
+  "classification": "successful native run; summary from log, full state JSON in workflow artifact",
+  "native": {
+    "feasible": [
+      "boost_and_hv50",
+      "boost_and_pf",
+      "boost_hv50_lv315"
+    ],
+    "ranking": [
+      "boost_hv50_lv315",
+      "boost_and_pf",
+      "boost_and_hv50",
+      "fixed_boost",
+      "cooling_pf_0p98",
+      "hv_50_mva",
+      "hv_10pct_z",
+      "lv_3p15_mva",
+      "reference"
+    ],
+    "selected": "boost_hv50_lv315",
+    "options": {
+      "reference": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 9,
+          "voltage_violations": 9,
+          "overloads": 0,
+          "above_90pct_target": 1,
+          "balance_violations": 0,
+          "max_balance_residual": 5.7171973821823485e-9,
+          "min_v": 0.9195102006107742,
+          "max_v": 1.02,
+          "max_trafo_pct": 90.49948118744,
+          "max_line_pct": 32.656187390688004,
+          "min_voltage_margin": -0.030489799389225802
+        },
+        "nominal_loss_mw": 0.20742534481056574,
+        "fault": {
+          "max": {
+            "mv": 9.649611639801641,
+            "feeder": 9.24091967533088,
+            "lv": 57.4155500645424
+          },
+          "min": {
+            "mv": 7.874927649776995,
+            "feeder": 7.556684676523355,
+            "lv": 46.69722612308871
+          }
+        }
+      },
+      "fixed_boost": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 1,
+          "voltage_violations": 1,
+          "overloads": 0,
+          "above_90pct_target": 1,
+          "balance_violations": 0,
+          "max_balance_residual": 4.298824407555912e-9,
+          "min_v": 0.9470498423481288,
+          "max_v": 1.03388221709513,
+          "max_trafo_pct": 90.1208312978101,
+          "max_line_pct": 31.70656503389358,
+          "min_voltage_margin": -0.0029501576518711214
+        },
+        "nominal_loss_mw": 0.19665574953237142,
+        "fault": {
+          "max": {
+            "mv": 9.649611639801641,
+            "feeder": 9.24091967533088,
+            "lv": 57.4155500645424
+          },
+          "min": {
+            "mv": 7.874927649776995,
+            "feeder": 7.556684676523355,
+            "lv": 46.69722612308871
+          }
+        }
+      },
+      "hv_50_mva": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 6,
+          "voltage_violations": 6,
+          "overloads": 0,
+          "above_90pct_target": 0,
+          "balance_violations": 0,
+          "max_balance_residual": 8.996039468911476e-9,
+          "min_v": 0.9287260158349596,
+          "max_v": 1.02,
+          "max_trafo_pct": 89.60144830983377,
+          "max_line_pct": 32.33213768840656,
+          "min_voltage_margin": -0.02127398416504034
+        },
+        "nominal_loss_mw": 0.19293460512383087,
+        "fault": {
+          "max": {
+            "mv": 11.735531447930821,
+            "feeder": 11.128352048267615,
+            "lv": 58.64698533783193
+          },
+          "min": {
+            "mv": 9.416012810707997,
+            "feeder": 8.95623231847089,
+            "lv": 47.71873132926641
+          }
+        }
+      },
+      "hv_10pct_z": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 7,
+          "voltage_violations": 7,
+          "overloads": 0,
+          "above_90pct_target": 0,
+          "balance_violations": 0,
+          "max_balance_residual": 6.9862799989550695e-9,
+          "min_v": 0.9264948117026024,
+          "max_v": 1.02,
+          "max_trafo_pct": 89.81722838676389,
+          "max_line_pct": 32.41000061684953,
+          "min_voltage_margin": -0.02350518829739756
+        },
+        "nominal_loss_mw": 0.20647851246181748,
+        "fault": {
+          "max": {
+            "mv": 11.216345529334125,
+            "feeder": 10.656280952793258,
+            "lv": 58.37401220693148
+          },
+          "min": {
+            "mv": 9.117924401893056,
+            "feeder": 8.68251530868353,
+            "lv": 47.54108101738293
+          }
+        }
+      },
+      "lv_3p15_mva": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 7,
+          "voltage_violations": 7,
+          "overloads": 0,
+          "above_90pct_target": 0,
+          "balance_violations": 0,
+          "max_balance_residual": 4.7474255637780516e-9,
+          "min_v": 0.9257220450811975,
+          "max_v": 1.02,
+          "max_trafo_pct": 89.89220527265115,
+          "max_line_pct": 32.43705557011785,
+          "min_voltage_margin": -0.02427795491880247
+        },
+        "nominal_loss_mw": 0.1792221795605441,
+        "fault": {
+          "max": {
+            "mv": 9.649611639801641,
+            "feeder": 9.24091967533088,
+            "lv": 70.0813305515303
+          },
+          "min": {
+            "mv": 7.874927649776995,
+            "feeder": 7.556684676523355,
+            "lv": 56.81091345515474
+          }
+        }
+      },
+      "cooling_pf_0p98": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 6,
+          "voltage_violations": 6,
+          "overloads": 0,
+          "above_90pct_target": 0,
+          "balance_violations": 0,
+          "max_balance_residual": 6.3472942457565296e-9,
+          "min_v": 0.928994622744375,
+          "max_v": 1.02,
+          "max_trafo_pct": 88.66559958817403,
+          "max_line_pct": 31.99444236880093,
+          "min_voltage_margin": -0.021005377255624902
+        },
+        "nominal_loss_mw": 0.20237863567535053,
+        "fault": {
+          "max": {
+            "mv": 9.649611639801641,
+            "feeder": 9.24091967533088,
+            "lv": 57.4155500645424
+          },
+          "min": {
+            "mv": 7.874927649776995,
+            "feeder": 7.556684676523355,
+            "lv": 46.69722612308871
+          }
+        }
+      },
+      "boost_and_hv50": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 0,
+          "voltage_violations": 0,
+          "overloads": 0,
+          "above_90pct_target": 0,
+          "balance_violations": 0,
+          "max_balance_residual": 9.91259518912102e-10,
+          "min_v": 0.9557750881078357,
+          "max_v": 1.0365105130314893,
+          "max_trafo_pct": 87.06566757658778,
+          "max_line_pct": 31.417116633499482,
+          "min_voltage_margin": 0.00577508810783578
+        },
+        "nominal_loss_mw": 0.18298991868318804,
+        "fault": {
+          "max": {
+            "mv": 11.735531447930821,
+            "feeder": 11.128352048267615,
+            "lv": 58.64698533783193
+          },
+          "min": {
+            "mv": 9.416012810707997,
+            "feeder": 8.95623231847089,
+            "lv": 47.71873132926641
+          }
+        }
+      },
+      "boost_and_pf": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 0,
+          "voltage_violations": 0,
+          "overloads": 0,
+          "above_90pct_target": 0,
+          "balance_violations": 0,
+          "max_balance_residual": 7.113847289019759e-10,
+          "min_v": 0.9562133380881482,
+          "max_v": 1.0356919777514557,
+          "max_trafo_pct": 88.35048592235867,
+          "max_line_pct": 31.083717131074273,
+          "min_voltage_margin": 0.006213338088148279
+        },
+        "nominal_loss_mw": 0.19194526535527778,
+        "fault": {
+          "max": {
+            "mv": 9.649611639801641,
+            "feeder": 9.24091967533088,
+            "lv": 57.4155500645424
+          },
+          "min": {
+            "mv": 7.874927649776995,
+            "feeder": 7.556684676523355,
+            "lv": 46.69722612308871
+          }
+        }
+      },
+      "boost_hv50_lv315": {
+        "metrics": {
+          "states": 27,
+          "converged": 27,
+          "flagged": 0,
+          "voltage_violations": 0,
+          "overloads": 0,
+          "above_90pct_target": 0,
+          "balance_violations": 0,
+          "max_balance_residual": 2.4712409896210374e-10,
+          "min_v": 0.9613176952299891,
+          "max_v": 1.0366729931052783,
+          "max_trafo_pct": 71.02660816667755,
+          "max_line_pct": 31.235977000847505,
+          "min_voltage_margin": 0.011317695229989155
+        },
+        "nominal_loss_mw": 0.15652639417144865,
+        "fault": {
+          "max": {
+            "mv": 11.735531447930821,
+            "feeder": 11.128352048267615,
+            "lv": 71.92496034992992
+          },
+          "min": {
+            "mv": 9.416012810707997,
+            "feeder": 8.95623231847089,
+            "lv": 58.330142103636064
+          }
+        }
+      }
+    },
+    "extended": {
+      "states": 72,
+      "converged": 72,
+      "flagged": 0,
+      "voltage_violations": 0,
+      "overloads": 0,
+      "above_90pct_target": 0,
+      "balance_violations": 0,
+      "max_balance_residual": 7.079714592350683e-11,
+      "min_v": 0.9859139824643149,
+      "max_v": 1.0158389019492777,
+      "max_trafo_pct": 66.81337500958607,
+      "max_line_pct": 29.383087536032516,
+      "min_voltage_margin": 0.034161098050722316
+    }
+  },
+  "independent_summary_comparison": {
+    "options": 9,
+    "max_absolute_errors": {
+      "min_v": 2.4758084471443453e-11,
+      "max_v": 7.394085344003543e-14,
+      "max_trafo_pct": 8.618243896307831e-9,
+      "nominal_loss_mw": 6.180056466575934e-13
+    },
+    "voltage_and_90pct_counts_match": true,
+    "scope": "aggregate metrics, not all per-state comparisons"
+  },
+  "independent_grouped_nominal": {
+    "classification": "independently executed grouped analytic radial solution in JavaScript; five symmetry classes weighted 1+1+4+2+64; not a separate 72-state native run for each option",
+    "reference": {
+      "min_v": 0.9454366454115513,
+      "max_trafo_pct": 84.91504287124715,
+      "voltage_violations": 2
+    },
+    "boost_and_pf": {
+      "min_v": 0.9805746892469032,
+      "max_trafo_pct": 83.25514547782134,
+      "voltage_violations": 0
+    },
+    "boost_and_hv50": {
+      "min_v": 0.980918563251841,
+      "max_trafo_pct": 81.84348455087644,
+      "voltage_violations": 0
+    },
+    "boost_hv50_lv315": {
+      "min_v": 0.9859139824640336,
+      "max_trafo_pct": 66.81337500970169,
+      "voltage_violations": 0
+    }
+  }
+}

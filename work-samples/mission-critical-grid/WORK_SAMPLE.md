@@ -1,0 +1,24 @@
+# MissionCriticalGrid — engineering work sample
+Independent AI-assisted educational case study of a synthetic 24 MW IT campus, 110/20/0.4 kV. Not affiliated with a client, consultancy, or operating facility; not a construction design.
+
+## Scope and evidence
+- 38-bus reference network: 41 single-component outages, 124 solved states. [Native evidence](W3_NATIVE_EVIDENCE.md).
+- Manufacturer-based UPS efficiency update: 42 steady states passed the predefined capacity screen; worst restored voltage 0.950815 pu. [Evidence](LR0_DESIGN_SENSITIVITY.md).
+- Expanded model: 68 buses, 34 transformers, 32 MV feeders and 32 equivalent loads. All LV transformer paths represented. [Study protocol](DISTRIBUTION_STUDY_PROTOCOL.md).
+- Independent AC solver and historical CT158/cable benchmarks: [shared verified engineering methods](https://github.com/Open-Energy-Methods/PowerSystemsLab/pull/2).
+- Double-outage Boolean screen: 71 singles and 2485 pairs; 128 pairs disconnect one 1.5 MW IT block, nine disconnect all 24 MW. No reliability probability or continuity claim. [Evidence](W6_TOPOLOGY_SCREEN.md).
+
+## Engineering decisions
+The 38-bus result concealed the impact of missing downstream transformer losses. The expanded model's diagnostic run found 0.945437 pu following MV-section outage at nominal input, below assumed 0.95 threshold; 2 of 72 nominal/restored cases violate voltage. The 81-case sweep over upstream voltage, cooling and fixed synthetic tap positions produced 29 voltage violations. At tap -1: 1/27 violations, neutral: 9/27, +1: 19/27. Fixed ratio change is a promising option, not a qualified tap-control design. All 153 states subsequently passed power balance with tighter internal solver tolerance, with design flags unchanged. Fault reference corrections: transformer correction applies only in maximum case, and LV minimum voltage factor .90 matches the chosen 10% convention. Corrected fault run passed 18/18 comparisons (max relative discrepancy 1.1534e-14). [Run history](DISTRIBUTION_RUN_HISTORY.md), [diagnostic evidence](DISTRIBUTION_DIAGNOSTIC_RESULTS.json).
+
+Continuous-current screening rejects 630 A MV switchgear for full 40 MVA transformer-rated 20 kV incomer (1154.7 A). UPS, generator and utility fault characteristics differ; prospective initial current alone cannot establish protection coordination. Exact equipment data, sequence networks, actual cable and breaker duty, source-dependent coordination and current standards review remain required. No settings selected.
+
+## Recommendations
+Investigate voltage regulation and transformer/cable impedance alternatives; compare load-dependent UPS conversion losses and cooling demand; assess protection under each supply mode, verify equipment and transfer constraints; extend reliability assessment with common-cause failures and battery/generator/cooling service limits. Do not equate converged power flows with service continuity or certified resilience.
+
+The historical numerical checks and the topology screen are usable as a portfolio of engineering methods. The full corrected distribution verification workflow passed; physical design and actual equipment qualification remain open. No native commercial software, hardware validation, standards compliance or engineering certification claimed.
+
+[Equipment and protection screen protocol](W4_W5_SCREEN_PROTOCOL.md): generic rating classes, synthetic inverse-time coordination, representative fixed-field generator current and manufacturer UPS sample comparisons. Calculation step passed in run 46769925809. [Results and limitations](W4_W5_SCREEN_RESULTS.md). No approved equipment or settings.
+
+## W7 — Design alternatives
+[Nine-option design study](DESIGN_OPTIONS_RESULTS.md): native 243/243 sensitivity states and 72/72 extended nominal states converged and passed numerical balance. Three combined alternatives passed the tested voltage and loading screens. The 40/2.5 MVA option with fixed ratio boost and cooling PF 0.98 retains capacity and avoids the larger LV transformer fault-current penalty in the equivalent-source screen. The higher-capacity option has the largest voltage margin but 71.925 kA prospective LV initial symmetrical current, above a hypothetical 65 kA class. Neither is an approved design. Full integrated verification of prior distribution workflow: [46770023874](https://github.com/Open-Energy-Methods/PowerSystemsLab/actions/runs/46770023874).

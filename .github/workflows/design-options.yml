@@ -1,0 +1,30 @@
+name: Distribution design alternatives
+on:
+  pull_request:
+    paths:
+      - 'work-samples/mission-critical-grid/design_options.py'
+      - 'work-samples/mission-critical-grid/test_design_options.py'
+      - '.github/workflows/design-options.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandapower==3.5.6
+      - run: python -m pip freeze > design-options-environment.txt
+      - run: python -m unittest discover -s work-samples/mission-critical-grid -p 'test_design_options.py' -v
+      - run: python work-samples/mission-critical-grid/design_options.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-options
+          path: |
+            design-options.json
+            design-options-environment.txt
