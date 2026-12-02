@@ -59,7 +59,7 @@ def case_network(a, outage=None, phase='normal', builder=build):
                 n.line.loc[n.line.from_bus.eq(bus)|n.line.to_bus.eq(bus),'in_service']=False
                 n.trafo.loc[n.trafo.lv_bus.eq(bus)|n.trafo.hv_bus.eq(bus),'in_service']=False
         elif kind=='feeder': available(n,'line',key)
-        elif kind=='lv_transformer': available(n,'trafo',f'T-{key}' if key.startswith('B') else f'T-B01-{key}')
+        elif kind=='lv_transformer': available(n,'trafo',f'T-B01-{key}' if key in ('A','B') else f'T-{key}')
         elif kind=='coupler': n.switch.at[coupler,'closed']=False
         else: raise ValueError(kind)
         if phase=='restored' and kind in ('source','hv_transformer'):

@@ -1,6 +1,6 @@
 import unittest
 from campus import inputs
-from contingencies import index
+from contingencies import index,case_network
 from distribution_study import expanded,outages,network,solve
 from utility_fault_screen import independent
 
@@ -10,6 +10,13 @@ class Distribution(unittest.TestCase):
         n=expanded(self.a)
         self.assertEqual((len(n.bus),len(n.trafo),len(n.line),len(n.load)),(68,34,32,32))
         self.assertEqual(len(set(outages(self.a))),71)
+    def test_legacy_lv_outage_keys(self):
+        for side in ('A','B'):
+            n,frac,live=case_network(self.a,('lv_transformer',side),'restored')
+            self.assertFalse(n.trafo.at[index(n.trafo,'T-B01-'+side),'in_service'])
+            self.assertNotIn(index(n.bus,'B01-'+side+'-LV'),live)
+            self.assertEqual(sum(frac),16)
+
     def test_remote_transformer(self):
         n,frac,live,_=network(self.a,('lv_transformer','B16-A'))
         self.assertFalse(n.trafo.at[index(n.trafo,'T-B16-A'),'in_service'])
