@@ -4,6 +4,8 @@ on:
     paths:
       - 'work-samples/mission-critical-grid/equipment_duty.py'
       - 'work-samples/mission-critical-grid/test_equipment_duty.py'
+      - 'work-samples/mission-critical-grid/generator_ac_duty.py'
+      - 'work-samples/mission-critical-grid/test_generator_ac_duty.py'
       - '.github/workflows/equipment-duty.yml'
   workflow_dispatch:
 permissions:
@@ -22,10 +24,15 @@ jobs:
       - run: python -m unittest discover -s work-samples/mission-critical-grid -p 'test_equipment_duty.py' -v
       - run: python work-samples/mission-critical-grid/equipment_duty.py
         if: always()
+      - run: python -m unittest discover -s work-samples/mission-critical-grid -p 'test_generator_ac_duty.py' -v
+        if: always()
+      - run: python work-samples/mission-critical-grid/generator_ac_duty.py
+        if: always()
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: equipment-duty
           path: |
             equipment-duty-results.json
+            generator-ac-duty.json
             equipment-duty-environment.txt
