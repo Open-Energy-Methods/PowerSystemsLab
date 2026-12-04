@@ -23,3 +23,7 @@ Shared native evidence: [fault and relay qualification run](https://github.com/O
 LR0 literature-driven sensitivity: [design basis and results](LR0_DESIGN_SENSITIVITY.md). Original v0.1 results retained. 42 steady-state cases passed; narrow voltage margin requires additional robustness study. No equipment qualification or service continuity claim.
 
 Application-focused extension: [68-bus study protocol](DISTRIBUTION_STUDY_PROTOCOL.md), [run history](DISTRIBUTION_RUN_HISTORY.md), [W4/W5 results](W4_W5_SCREEN_RESULTS.md). Numerical load-flow gate passed for 153 states; 2 nominal contingency voltage failures and 29 sweep voltage failures retained. Utility-only initial symmetrical 3ph comparisons 18/18 passed. Generic equipment/protection screen executed; not actual breaker duty or settings. W6 Boolean connectivity 2485 double-outage pairs, no probabilities. Overall integrated design gates open.
+
+GroundingLab initial scope: [results](GROUNDING_RESULTS.md), [protocol](GROUNDING_PROTOCOL.md). 30 native comparisons and 112 independent phase-domain checks pass; local hypothetical zero-sequence equivalents only. Full W4/W5/grounding design qualification open.
+
+Utility radial equipment duty: [results](EQUIPMENT_DUTY_RESULTS.md), 54 bus cases and 1968 terminal comparisons passed. Initial/peak/thermal numerical consistency established for bounded utility-only three-phase model. Breaking AC and DC envelope illustrative; full equipment and W4/W5 gates open.
