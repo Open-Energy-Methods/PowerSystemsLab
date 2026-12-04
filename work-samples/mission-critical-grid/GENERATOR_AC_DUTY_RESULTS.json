@@ -1,0 +1,37 @@
+{
+  "run": 47290076203,
+  "job": 144896086114,
+  "tested_head": "25ab8b3ee16630224e9b7bc5cd95ba39463f23d8",
+  "classification": "representative fixed-field symmetrical AC envelope only, no validated excitation or breaking duty",
+  "initial_a": 35633.33692654722,
+  "ac_at_50ms_a": 21392.621830813154,
+  "oem_separately_excited_sustained_a": 17703,
+  "rows": [
+    {
+      "clearing_s": 0.1,
+      "ac_at_end_a": 16904.77060158263,
+      "ac_i2t_a2s": 53600133.816051014,
+      "ac_equivalent_rms_a": 23151.70270542774,
+      "midpoint_relative_error": 3.728613595504156e-9
+    },
+    {
+      "clearing_s": 0.5,
+      "ac_at_end_a": 4032.804965444052,
+      "ac_i2t_a2s": 87816881.85397305,
+      "ac_equivalent_rms_a": 13252.688923684358,
+      "midpoint_relative_error": 2.3896888117161017e-9
+    },
+    {
+      "clearing_s": 1,
+      "ac_at_end_a": 2031.4060593993229,
+      "ac_i2t_a2s": 91521162.38441356,
+      "ac_equivalent_rms_a": 9566.669346455617,
+      "midpoint_relative_error": 2.2966746587516705e-9
+    }
+  ],
+  "ups_published_total_i2t_a2s": {
+    "normal": 54273600,
+    "battery": 25608960
+  },
+  "ups_limitation": "OEM capability table total, not integrated from discrete current samples; not a common fault duration or actual breaker let-through"
+}

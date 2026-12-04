@@ -28,3 +28,5 @@ The historical numerical checks and the topology screen are usable as a portfoli
 
 ## Equipment short-circuit duty
 [Utility duty verification](EQUIPMENT_DUTY_RESULTS.md): 54/54 radial utility-only cases, 162 bus initial/peak/thermal comparisons and 1968 native line/transformer terminal initial current comparisons passed. Maximum LV initial 57.416 kA RMS, peak 131.640 kA, 1 s thermal 58.015 kA. Restored LV fault path traced through surviving source and transformer, ideal MV coupler, feeder and LV transformer. Hypothetical equipment and conductor withstand screens only. Generator and UPS duties are distinct; no final equipment ratings or protection settings. [Protocol](EQUIPMENT_DUTY_PROTOCOL.md).
+
+Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytical fixed-field AC envelope and midpoint quadrature verified; no DC or AVR recovery. Repeat utility and generator calculation workflow passed at tested commit 25ab8b3. Actual generator/UPS breaking and thermal duty remain open.
