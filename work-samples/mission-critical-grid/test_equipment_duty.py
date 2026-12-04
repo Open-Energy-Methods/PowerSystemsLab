@@ -1,6 +1,6 @@
 import math
 import unittest
-from equipment_duty import duty,ratings,route
+from equipment_duty import duty,ratings,route,switchless
 from distribution_study import network
 from campus import inputs
 from contingencies import index
@@ -25,3 +25,12 @@ class EquipmentDuty(unittest.TestCase):
         for outage,side,count in [(None,'A',3),(('hv_transformer','B'),'B',4),(('mv_bus','A'),'B',3)]:
             n,_,_,_=network(a,outage,tap=0);b=index(n.bus,'B01-'+side+'-LV')
             self.assertEqual(len(route(n,b)),count)
+
+    def test_switch_contraction(self):
+        n,_,_,_=network(inputs(),('hv_transformer','B'),tap=0)
+        b=index(n.bus,'MV-B');m,mb=switchless(n,b)
+        self.assertEqual(len(m.switch),0)
+        self.assertEqual(mb,index(m.bus,'MV-A'))
+        self.assertTrue(n.switch.closed.iloc[0])
+        self.assertFalse(m.bus.at[b,'in_service'])
+        self.assertEqual(m.line.at[index(m.line,'F01-B'),'from_bus'],mb)

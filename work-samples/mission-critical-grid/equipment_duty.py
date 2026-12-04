@@ -1,4 +1,5 @@
 """Utility-only radial three-phase duty screen, 50 Hz; educational, not design approval."""
+from copy import deepcopy
 import math
 import json
 from pathlib import Path
@@ -46,13 +47,30 @@ def route(n,target):
         nxt,kind,k=prev[cur];path.add((kind,k));cur=nxt
     return path
 
-def branches(n,b,ik_ka):
+def switchless(n,target):
+    """Contract ideal closed bus-bus switch for native branch export only.
+    Preserve original graph for coupler path. No electrical impedance changed.
+    """
+    m=deepcopy(n);b=target
+    for r in m.switch.itertuples():
+        assert r.et=='b' and r.z_ohm==0
+        if not r.closed:continue
+        keep,drop=r.bus,r.element
+        assert m.bus.at[keep,'vn_kv']==m.bus.at[drop,'vn_kv']
+        for table,cols in [('line',('from_bus','to_bus')),('trafo',('hv_bus','lv_bus')),('ext_grid',('bus',)),('load',('bus',))]:
+            for col in cols:m[table].loc[m[table][col].eq(drop),col]=keep
+        m.bus.at[drop,'in_service']=False
+        if b==drop:b=keep
+    m.switch.drop(m.switch.index,inplace=True)
+    return m,b
+
+def branches(n,b,ik_ka,native):
     path=route(n,b);kv=float(n.bus.at[b,'vn_kv']);rows=[]
     for kind,cols,rescols in [('line',('from_bus','to_bus'),('ikss_from_ka','ikss_to_ka')),('trafo',('hv_bus','lv_bus'),('ikss_hv_ka','ikss_lv_ka'))]:
         for k,r in n[kind].iterrows():
             if not r.in_service:continue
             expected=[ik_ka*kv/float(n.bus.at[r[col],'vn_kv']) if (kind,k) in path else 0. for col in cols]
-            actual=[float(n['res_'+kind+'_sc'].at[k,col]) for col in rescols]
+            actual=[float(native['res_'+kind+'_sc'].at[k,col]) for col in rescols]
             for terminal,a,e in zip(cols,actual,expected):
                 if not math.isfinite(a):raise ValueError('nonfinite branch result')
                 rows.append(dict(kind=kind,device=r['name'],terminal=terminal,native_ka=a,reference_ka=e,error_ka=abs(a-e)))
@@ -81,13 +99,16 @@ def main():
                     n,_,live,_=network(a,outage,tap=0);n.load['in_service']=False;n.line['endtemp_degree']=90.
                     b=index(n.bus,name);assert b in live
                     # Single-source radial component, no other sources or shunt currents.
-                    calc_sc(n,bus=b,fault='3ph',case=case,lv_tol_percent=10,topology='radial',ip=True,ith=True,tk_s=tk,branch_results=True,use_pre_fault_voltage=False)
+                    calc_sc(n,bus=b,fault='3ph',case=case,lv_tol_percent=10,topology='radial',ip=True,ith=True,tk_s=tk,branch_results=False,use_pre_fault_voltage=False)
                     d=duty(z,e,tk)
                     native={k:float(n.res_bus_sc.at[b,c])*1000 for k,c in [('ik_a','ikss_ka'),('peak_a','ip_ka'),('thermal_a','ith_ka')]}
                     errors={k:abs(native[k]-d[k])/d[k] for k in native}
                     rows.append(dict(outage=outage,case=case,bus=name,z_ohm=[z.real,z.imag],**d,native=native,errors=errors,screen=ratings(d,'lv' if level=='lv' else 'mv')))
                     if tk==.1:
-                        branch_rows.extend(dict(outage=outage,case=case,fault_bus=name,**r) for r in branches(n,b,native['ik_a']/1000))
+                        m,mb=switchless(n,b)
+                        calc_sc(m,bus=mb,fault='3ph',case=case,lv_tol_percent=10,topology='radial',ip=False,ith=False,branch_results=True,use_pre_fault_voltage=False)
+                        assert abs(float(m.res_bus_sc.at[mb,'ikss_ka'])-native['ik_a']/1000)<1e-6
+                        branch_rows.extend(dict(outage=outage,case=case,fault_bus=name,**r) for r in branches(n,b,native['ik_a']/1000,m))
     err=max(max(r['errors'].values()) for r in rows)
     b_err=max(r['error_ka'] for r in branch_rows if r['error_ka'] is not None)
     data=dict(classification='bounded utility-only radial 3ph duty, not approved equipment',states=len(rows),max_relative_error=err,branch_comparisons=sum(r['error_ka'] is not None for r in branch_rows),max_branch_error_ka=b_err,rows=rows,branch_rows=branch_rows)
