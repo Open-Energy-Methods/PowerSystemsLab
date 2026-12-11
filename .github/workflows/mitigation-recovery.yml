@@ -1,0 +1,33 @@
+name: Literature mitigation and generator recovery
+on:
+  pull_request:
+    paths:
+      - 'work-samples/mission-critical-grid/fault_mitigation.py'
+      - 'work-samples/mission-critical-grid/generator_recovery.py'
+      - 'work-samples/mission-critical-grid/test_fault_mitigation.py'
+      - '.github/workflows/mitigation-recovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandapower==3.5.6
+      - run: python -m unittest discover -s work-samples/mission-critical-grid -p 'test_fault_mitigation.py' -v
+      - run: python work-samples/mission-critical-grid/fault_mitigation.py
+        if: always()
+      - run: python work-samples/mission-critical-grid/generator_recovery.py
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mitigation-recovery
+          path: |
+            fault-mitigation-results.json
+            generator-recovery-results.json
