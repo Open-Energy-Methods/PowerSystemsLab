@@ -132,7 +132,7 @@ def native_checks():
         n=pp.create_empty_network(sn_mva=5,f_hz=50)
         a=pp.create_bus(n,vn_kv=kv);b=pp.create_bus(n,vn_kv=.4)
         pp.create_ext_grid(n,a,vm_pu=vm)
-        pp.create_transformer_from_parameters(n,a,b,mva,kv,.4,vk,1.,0.,0.,shift_degree=0)
+        pp.create_transformer_from_parameters(n,a,b,sn_mva=mva,vn_hv_kv=kv,vn_lv_kv=.4,vk_percent=vk,vkr_percent=1.,pfe_kw=0.,i0_percent=0.,shift_degree=0)
         load=loads('retain');pp.create_load(n,b,p_mw=load.real,q_mvar=load.imag)
         pp.runpp(n,calculate_voltage_angles=True,numba=False,tolerance_mva=1e-10)
         v,send,i=transformer_pf(load,tz(mva,vk),vm)
