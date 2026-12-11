@@ -27,3 +27,5 @@ Application-focused extension: [68-bus study protocol](DISTRIBUTION_STUDY_PROTOC
 GroundingLab initial scope: [results](GROUNDING_RESULTS.md), [protocol](GROUNDING_PROTOCOL.md). 30 native comparisons and 112 independent phase-domain checks pass; local hypothetical zero-sequence equivalents only. Full W4/W5/grounding design qualification open.
 
 Utility radial equipment duty: [results](EQUIPMENT_DUTY_RESULTS.md), 54 bus cases and 1968 terminal comparisons passed. Initial/peak/thermal numerical consistency established for bounded utility-only three-phase model. Breaking AC and DC envelope illustrative; full equipment and W4/W5 gates open.
+
+ProtectionCoordinationLab initial manufacturer-table screening: [results](PROTECTION_RESULTS.md), [protocol](PROTECTION_PROTOCOL.md). 72 timing cases executed; no full selectivity or settings approval. Stacked PR #6 depends on PR #5.

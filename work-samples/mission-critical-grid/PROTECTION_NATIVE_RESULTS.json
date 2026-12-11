@@ -1,0 +1,245 @@
+{
+  "run": 48805877039,
+  "job": 150055943284,
+  "tested_head": "9d6d220209410da91ba0b4f6436d18549e95ef32",
+  "classification": "successful Python calculation log summary; full rows in workflow artifact",
+  "cases": 12,
+  "variants": {
+    "reference_delay": {
+      "screen_pass": 12,
+      "insufficient_margin": 0,
+      "unresolved": 0
+    },
+    "upstream_0p2": {
+      "screen_pass": 0,
+      "insufficient_margin": 12,
+      "unresolved": 0
+    },
+    "upstream_0p4": {
+      "screen_pass": 12,
+      "insufficient_margin": 0,
+      "unresolved": 0
+    },
+    "upstream_zsi_unrestrained": {
+      "screen_pass": 0,
+      "insufficient_margin": 0,
+      "unresolved": 12
+    },
+    "both_instantaneous": {
+      "screen_pass": 0,
+      "insufficient_margin": 9,
+      "unresolved": 3
+    },
+    "downstream_instantaneous": {
+      "screen_pass": 12,
+      "insufficient_margin": 0,
+      "unresolved": 0
+    }
+  },
+  "reference_example": {
+    "fault": "ABC",
+    "case": "max",
+    "outage": null,
+    "bus": "B01-A-LV",
+    "current_a": 57415.5500645424,
+    "up": {
+      "current_a": 57415.5500645424,
+      "S_pickup": "above",
+      "I_pickup": "disabled",
+      "L_pickup": "above",
+      "function": "S",
+      "nontrip_s": 0.23,
+      "max_break_s": 0.32,
+      "basis": "S definite-time anchor extension"
+    },
+    "down": {
+      "current_a": 57415.5500645424,
+      "S_pickup": "above",
+      "I_pickup": "disabled",
+      "L_pickup": "above",
+      "function": "S",
+      "nontrip_s": 0.08,
+      "max_break_s": 0.14,
+      "basis": "S definite-time anchor extension"
+    },
+    "gap_s": 0.09,
+    "status": "screen_pass",
+    "required_gap_s": 0.05
+  },
+  "thermal": [
+    {
+      "duration_s": 0.05,
+      "i2t_a2s": 233480389.1733875,
+      "minimum_mm2": 106.85360203226273,
+      "screen_240mm2": true
+    },
+    {
+      "duration_s": 0.14,
+      "i2t_a2s": 530762116.4934102,
+      "minimum_mm2": 161.10681841217144,
+      "screen_240mm2": true
+    },
+    {
+      "duration_s": 0.2,
+      "i2t_a2s": 728554952.023346,
+      "minimum_mm2": 188.753546241667,
+      "screen_240mm2": true
+    },
+    {
+      "duration_s": 0.32,
+      "i2t_a2s": 1124140399.1008263,
+      "minimum_mm2": 234.46295832265452,
+      "screen_240mm2": true
+    },
+    {
+      "duration_s": 0.5,
+      "i2t_a2s": 1717518569.1593451,
+      "minimum_mm2": 289.8108783466325,
+      "screen_240mm2": false
+    }
+  ],
+  "ups": {
+    "unit": {
+      "name": "hypothetical UPS output device",
+      "In": 2500,
+      "Ir": 2200,
+      "tr": 4,
+      "isd_mult": 1.5,
+      "tsd": 0,
+      "ii_mult": null,
+      "ii_mode": "standard",
+      "ig": 500,
+      "zsi_restrained": true
+    },
+    "samples": [
+      {
+        "mode": "normal",
+        "time_ms": 10,
+        "capability_a": 4320,
+        "S_pickup": "above",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "normal",
+        "time_ms": 30,
+        "capability_a": 4320,
+        "S_pickup": "above",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "normal",
+        "time_ms": 100,
+        "capability_a": 4020,
+        "S_pickup": "above",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "normal",
+        "time_ms": 500,
+        "capability_a": 3240,
+        "S_pickup": "uncertain",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "normal",
+        "time_ms": 1000,
+        "capability_a": 3240,
+        "S_pickup": "uncertain",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "normal",
+        "time_ms": 5000,
+        "capability_a": 3240,
+        "S_pickup": "uncertain",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "battery",
+        "time_ms": 10,
+        "capability_a": 4320,
+        "S_pickup": "above",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "battery",
+        "time_ms": 30,
+        "capability_a": 4320,
+        "S_pickup": "above",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "battery",
+        "time_ms": 100,
+        "capability_a": 3840,
+        "S_pickup": "above",
+        "L_pickup": "above"
+      },
+      {
+        "mode": "battery",
+        "time_ms": 500,
+        "capability_a": 2160,
+        "S_pickup": "below",
+        "L_pickup": "below"
+      },
+      {
+        "mode": "battery",
+        "time_ms": 1000,
+        "capability_a": 2160,
+        "S_pickup": "below",
+        "L_pickup": "below"
+      },
+      {
+        "mode": "battery",
+        "time_ms": 5000,
+        "capability_a": 2160,
+        "S_pickup": "below",
+        "L_pickup": "below"
+      }
+    ]
+  },
+  "ground": [
+    {
+      "rn_ohm": 0,
+      "ground_a": 48936.31136740106,
+      "up_pickup": "above",
+      "down_pickup": "above"
+    },
+    {
+      "rn_ohm": 0.01,
+      "ground_a": 18095.464516433392,
+      "up_pickup": "above",
+      "down_pickup": "above"
+    },
+    {
+      "rn_ohm": 0.05,
+      "ground_a": 4086.0363888269944,
+      "up_pickup": "above",
+      "down_pickup": "above"
+    },
+    {
+      "rn_ohm": 0.2,
+      "ground_a": 1035.408386997166,
+      "up_pickup": "above",
+      "down_pickup": "above"
+    }
+  ],
+  "anchors": {
+    "up": [
+      {
+        "current_a": 5700,
+        "nominal_trip_s": 200,
+        "min_trip_s": 160,
+        "max_trip_s": 200
+      }
+    ],
+    "down": [
+      {
+        "current_a": 4200,
+        "nominal_trip_s": 100,
+        "min_trip_s": 80,
+        "max_trip_s": 100
+      }
+    ]
+  }
+}
