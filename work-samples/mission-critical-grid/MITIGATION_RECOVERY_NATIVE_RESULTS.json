@@ -1,0 +1,525 @@
+{
+  "mitigation_run": 48817326970,
+  "mitigation_job": 150096432832,
+  "mitigation_tested_head": "d77006ceb2ff9676a77f3cfaee7e7f26f545c8e5",
+  "load_run": 48817532374,
+  "load_job": 150097166643,
+  "load_tested_head": "f138da6b411f7a56dae9803842169c8dee7765eb",
+  "mitigation": {
+    "literature": {
+      "reactor_ohm": 9.333333333333334,
+      "before_mva": 24.471157994237984,
+      "after_mva": 16.203615837924463,
+      "reduction_fraction": 0.33784842377545876,
+      "tap_no_load": [
+        {
+          "hv_kv": 135,
+          "tap_fraction": -0.175,
+          "measured_vk_percent": 19.5,
+          "no_load_secondary_kv": 22.909090909090907,
+          "ik_ka": 6.759479349827667
+        },
+        {
+          "hv_kv": 135,
+          "tap_fraction": 0,
+          "measured_vk_percent": 20.5,
+          "no_load_secondary_kv": 18.9,
+          "ik_ka": 5.541100073368834
+        },
+        {
+          "hv_kv": 135,
+          "tap_fraction": 0.125,
+          "measured_vk_percent": 22,
+          "no_load_secondary_kv": 16.799999999999997,
+          "ik_ka": 4.690899495718212
+        },
+        {
+          "hv_kv": 150,
+          "tap_fraction": -0.175,
+          "measured_vk_percent": 19.5,
+          "no_load_secondary_kv": 25.454545454545453,
+          "ik_ka": 7.510532610919631
+        },
+        {
+          "hv_kv": 150,
+          "tap_fraction": 0,
+          "measured_vk_percent": 20.5,
+          "no_load_secondary_kv": 21,
+          "ik_ka": 6.156777859298705
+        },
+        {
+          "hv_kv": 150,
+          "tap_fraction": 0.125,
+          "measured_vk_percent": 22,
+          "no_load_secondary_kv": 18.666666666666664,
+          "ik_ka": 5.212110550798014
+        },
+        {
+          "hv_kv": 165,
+          "tap_fraction": -0.175,
+          "measured_vk_percent": 19.5,
+          "no_load_secondary_kv": 27.999999999999996,
+          "ik_ka": 8.261585872011594
+        },
+        {
+          "hv_kv": 165,
+          "tap_fraction": 0,
+          "measured_vk_percent": 20.5,
+          "no_load_secondary_kv": 23.099999999999998,
+          "ik_ka": 6.772455645228575
+        },
+        {
+          "hv_kv": 165,
+          "tap_fraction": 0.125,
+          "measured_vk_percent": 22,
+          "no_load_secondary_kv": 20.53333333333333,
+          "ik_ka": 5.733321605877815
+        }
+      ]
+    },
+    "options": {
+      "reference": {
+        "states": 27,
+        "voltage_violations": 9,
+        "above90": 1,
+        "flagged": 9,
+        "min_v": 0.9195102006107568,
+        "max_loading": 90.49948118744199,
+        "loss_kw": 207.4253448105682,
+        "lv_max_ka": 57.4155500645424,
+        "lv_min_ka": 46.69722612308871,
+        "fault_error": 7.33106383296657e-15
+      },
+      "voltage_pf": {
+        "states": 27,
+        "voltage_violations": 0,
+        "above90": 0,
+        "flagged": 0,
+        "min_v": 0.9562133380881707,
+        "max_loading": 88.35048592233355,
+        "loss_kw": 191.9452653550763,
+        "lv_max_ka": 57.4155500645424,
+        "lv_min_ka": 46.69722612308871,
+        "fault_error": 7.33106383296657e-15
+      },
+      "reactor_0p5": {
+        "states": 27,
+        "voltage_violations": 0,
+        "above90": 0,
+        "flagged": 0,
+        "min_v": 0.9552712051422994,
+        "max_loading": 88.43762128562066,
+        "loss_kw": 192.8291976719031,
+        "lv_max_ka": 54.95468090131013,
+        "lv_min_ka": 44.70583691072295,
+        "fault_error": 4.418060097855154e-15
+      },
+      "reactor_1": {
+        "states": 27,
+        "voltage_violations": 0,
+        "above90": 0,
+        "flagged": 0,
+        "min_v": 0.9543183955697435,
+        "max_loading": 88.52591908259726,
+        "loss_kw": 193.7148156058196,
+        "lv_max_ka": 52.69436497212023,
+        "lv_min_ka": 42.876035615826055,
+        "fault_error": 4.624209494640452e-15
+      },
+      "reactor_2": {
+        "states": 27,
+        "voltage_violations": 0,
+        "above90": 0,
+        "flagged": 0,
+        "min_v": 0.9523802532002774,
+        "max_loading": 88.70607384056493,
+        "loss_kw": 195.4911606065809,
+        "lv_max_ka": 48.68539490288372,
+        "lv_min_ka": 39.628943611059725,
+        "fault_error": 1.0150703768722944e-15
+      },
+      "lv_z8": {
+        "states": 27,
+        "voltage_violations": 0,
+        "above90": 0,
+        "flagged": 0,
+        "min_v": 0.9502910416137788,
+        "max_loading": 88.9010938382122,
+        "loss_kw": 192.64605633205977,
+        "lv_max_ka": 44.90638294863062,
+        "lv_min_ka": 36.265727103397644,
+        "fault_error": 7.33106383296657e-15
+      },
+      "lv_z10": {
+        "states": 27,
+        "voltage_violations": 2,
+        "above90": 0,
+        "flagged": 2,
+        "min_v": 0.9439315046414027,
+        "max_loading": 89.50004597217014,
+        "loss_kw": 193.37501129259317,
+        "lv_max_ka": 37.026157715753065,
+        "lv_min_ka": 29.646150824949963,
+        "fault_error": 7.33106383296657e-15
+      },
+      "reactor_1_lv8": {
+        "states": 27,
+        "voltage_violations": 1,
+        "above90": 0,
+        "flagged": 1,
+        "min_v": 0.9482543874865192,
+        "max_loading": 89.0920349835716,
+        "loss_kw": 194.4310321317172,
+        "lv_max_ka": 41.954411508432706,
+        "lv_min_ka": 33.90950072484864,
+        "fault_error": 1.1045150244637885e-15
+      }
+    },
+    "tie_closed": [
+      {
+        "case": "max",
+        "level": "mv",
+        "native_ka": 19.299223279603286,
+        "reference_ka": 19.299223279603165,
+        "error": 6.258918471961468e-15
+      },
+      {
+        "case": "max",
+        "level": "feeder",
+        "native_ka": 17.652699911474233,
+        "reference_ka": 17.652699911474098,
+        "error": 7.647732101686508e-15
+      },
+      {
+        "case": "max",
+        "level": "lv",
+        "native_ka": 61.02160859287944,
+        "reference_ka": 61.02160859287944,
+        "error": 0
+      },
+      {
+        "case": "min",
+        "level": "mv",
+        "native_ka": 15.74985529955397,
+        "reference_ka": 15.749855299553875,
+        "error": 5.977636663803511e-15
+      },
+      {
+        "case": "min",
+        "level": "feeder",
+        "native_ka": 14.44047901879068,
+        "reference_ka": 14.440479018790603,
+        "error": 5.412542120791567e-15
+      },
+      {
+        "case": "min",
+        "level": "lv",
+        "native_ka": 49.96792263693156,
+        "reference_ka": 49.96792263693154,
+        "error": 4.265993250847702e-16
+      }
+    ],
+    "feasible": [
+      "voltage_pf",
+      "reactor_0p5",
+      "reactor_1",
+      "reactor_2",
+      "lv_z8"
+    ],
+    "frontier": [
+      "voltage_pf",
+      "reactor_0p5",
+      "reactor_1",
+      "reactor_2",
+      "lv_z8"
+    ]
+  },
+  "recovery": {
+    "classification": "manual graphical digitization and interpolation, not actual AVR model",
+    "pixels": [
+      [
+        88,
+        638
+      ],
+      [
+        127,
+        641
+      ],
+      [
+        167,
+        646
+      ],
+      [
+        207,
+        656
+      ],
+      [
+        247,
+        671
+      ],
+      [
+        271,
+        687
+      ],
+      [
+        295,
+        700
+      ],
+      [
+        310,
+        690
+      ],
+      [
+        319,
+        678
+      ],
+      [
+        326,
+        670
+      ],
+      [
+        343,
+        670
+      ],
+      [
+        406.6,
+        670
+      ]
+    ],
+    "anchors": [
+      [
+        0,
+        34659.55710829547
+      ],
+      [
+        0.001,
+        34659.55710829547
+      ],
+      [
+        0.003111318681889057,
+        32604.25914100979
+      ],
+      [
+        0.00987800349054146,
+        29446.01633495886
+      ],
+      [
+        0.03136128533767104,
+        24017.67553455358
+      ],
+      [
+        0.09956771314897653,
+        17692.435076910875
+      ],
+      [
+        0.19913763250268895,
+        12770.11152996409
+      ],
+      [
+        0.3982796774637342,
+        9798.293459860262
+      ],
+      [
+        0.6142354832509913,
+        12012.848989431948
+      ],
+      [
+        0.7965681799419515,
+        15340.542138766206
+      ],
+      [
+        0.9750452538322183,
+        18056.64950676335
+      ],
+      [
+        1.5931540101084143,
+        18056.64950676335
+      ],
+      [
+        10,
+        17703
+      ]
+    ],
+    "rows": [
+      {
+        "t_s": 0.05,
+        "oem_curve_a": 21229.245908512883,
+        "fixed_field_a": 21392.621830813154,
+        "oem_curve_ac_i2t": 34099573.093029134,
+        "fixed_field_ac_i2t": 35511519.88717478,
+        "relative_quadrature_error": 3.4977682627055336e-7,
+        "reading_band_ac_i2t": [
+          30175300.018881753,
+          38534194.66912477
+        ]
+      },
+      {
+        "t_s": 0.1,
+        "oem_curve_a": 17656.420157020286,
+        "fixed_field_a": 16904.77060158263,
+        "oem_curve_ac_i2t": 52569186.472880155,
+        "fixed_field_ac_i2t": 53600133.816051014,
+        "relative_quadrature_error": 2.2922955944067925e-7,
+        "reading_band_ac_i2t": [
+          46519379.26730169,
+          59405766.15481423
+        ]
+      },
+      {
+        "t_s": 0.5,
+        "oem_curve_a": 10904.678918470525,
+        "fixed_field_a": 4032.804965444052,
+        "oem_curve_ac_i2t": 109874181.07127556,
+        "fixed_field_ac_i2t": 87816881.85397305,
+        "relative_quadrature_error": 1.1301348164958333e-7,
+        "reading_band_ac_i2t": [
+          97229556.778013,
+          124163228.40642026
+        ]
+      },
+      {
+        "t_s": 1,
+        "oem_curve_a": 18056.64950676335,
+        "fixed_field_a": 2031.4060593993229,
+        "oem_curve_ac_i2t": 217272777.13852477,
+        "fixed_field_ac_i2t": 91521162.38441356,
+        "relative_quadrature_error": 5.725278365860684e-8,
+        "reading_band_ac_i2t": [
+          192268425.71325043,
+          245528924.00488263
+        ]
+      },
+      {
+        "t_s": 5,
+        "oem_curve_a": 17835.629400161943,
+        "fixed_field_a": 1832.5716142497383,
+        "oem_curve_ac_i2t": 1505354346.4315386,
+        "fixed_field_ac_i2t": 105110130.30883841,
+        "relative_quadrature_error": 8.263670048550113e-9,
+        "reading_band_ac_i2t": [
+          1376949491.159287,
+          1646938834.8479538
+        ]
+      },
+      {
+        "t_s": 10,
+        "oem_curve_a": 17703,
+        "fixed_field_a": 1832.5716133652854,
+        "oem_curve_ac_i2t": 3082739453.467767,
+        "fixed_field_ac_i2t": 121901723.9000739,
+        "relative_quadrature_error": 4.035314633378566e-9,
+        "reading_band_ac_i2t": [
+          2922492062.5345592,
+          3257101645.4097586
+        ]
+      }
+    ],
+    "minimum_anchor": [
+      0.3982796774637342,
+      9798.293459860262
+    ],
+    "sustained_a": 17703
+  },
+  "load": {
+    "classification": "coherent active-power droop sensitivity, not actual generator dynamics qualification",
+    "cases": 96,
+    "max_frequency_difference_hz": 0.00031735501112989395,
+    "max_energy_balance_residual_mws": 3.4350300381902343e-13,
+    "summary": {
+      "1:1": {
+        "False": {
+          "cases": 12,
+          "min_nadir_hz": 40.418780411013714,
+          "floor_failures": 12
+        },
+        "True": {
+          "cases": 12,
+          "min_nadir_hz": 45.3403534788167,
+          "floor_failures": 12
+        }
+      },
+      "2:1": {
+        "False": {
+          "cases": 18,
+          "min_nadir_hz": 47.4763211181621,
+          "floor_failures": 15
+        },
+        "True": {
+          "cases": 18,
+          "min_nadir_hz": 48.318918295909945,
+          "floor_failures": 11
+        }
+      },
+      "2:2": {
+        "False": {
+          "cases": 18,
+          "min_nadir_hz": 41.7839831082701,
+          "floor_failures": 18
+        },
+        "True": {
+          "cases": 18,
+          "min_nadir_hz": 45.65228905647107,
+          "floor_failures": 18
+        }
+      }
+    },
+    "examples": [
+      {
+        "n": 2,
+        "blocks": 2,
+        "droop": [
+          0.03,
+          0.03
+        ],
+        "H_s": 1.5,
+        "T_s": 0.6,
+        "staged": false,
+        "target_mw": 4.331260504201682,
+        "nadir_hz": 45.0703565942935,
+        "max_hz": 50,
+        "nadir_time_s": 2.23,
+        "final_hz": 48.8206218487302,
+        "static_hz": 48.8206218487395,
+        "static_mw": [
+          2.165630252100841,
+          2.165630252100841
+        ],
+        "final_mw": [
+          2.1656302523543216,
+          2.1656302523543216
+        ],
+        "max_frequency_difference_hz": 0.00009301492066068201,
+        "energy_balance_residual_mws": 5.88418203051333e-15,
+        "study_floor_pass": false
+      },
+      {
+        "n": 2,
+        "blocks": 2,
+        "droop": [
+          0.03,
+          0.03
+        ],
+        "H_s": 1.5,
+        "T_s": 0.6,
+        "staged": true,
+        "target_mw": 4.331260504201682,
+        "nadir_hz": 47.042003925647734,
+        "max_hz": 50,
+        "nadir_time_s": 3.92,
+        "final_hz": 48.82062184828567,
+        "static_hz": 48.8206218487395,
+        "static_mw": [
+          2.165630252100841,
+          2.165630252100841
+        ],
+        "final_mw": [
+          2.1656302519933237,
+          2.1656302519933237
+        ],
+        "max_frequency_difference_hz": 0.00005261254725739961,
+        "energy_balance_residual_mws": 1.27675647831893e-15,
+        "study_floor_pass": false
+      }
+    ]
+  }
+}

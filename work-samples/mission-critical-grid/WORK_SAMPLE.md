@@ -39,3 +39,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Literature-derived multiple-source short circuits
 [Published benchmark and multi-source study](MULTI_SOURCE_RESULTS.md): Boutsika & Papathanassiou Table 2 reconstructed five source contributions and 299.28 MVA hybrid total within .5% (actual combined 299.306 MVA). Thurner/Braun-inspired source-resolved network verified via augmented nodal equations and four native synthetic comparisons; 48 campus-inspired source/impedance cases. Two-generator representative 60.376 kA exceeds utility-only 51.613 kA; hypothetical overlap 103.963 kA. No actual source paralleling, generator/UPS dynamic qualification or equipment approval.
+
+## Literature mitigation and generator dynamics
+[Mitigation/recovery/load acceptance](MITIGATION_RECOVERY_RESULTS.md): reproduce published WF3 reactor fault level 24.47→16.2 MVA; 216 native campus load flows, 54 fault comparisons, five feasible mitigation alternatives under sampled constraints. Closed-tie sensitivity doubles MV initial current. Digitised OEM generator terminal envelope shows substantial excitation recovery and AC heating above fixed-field model. 96 coherent-bus droop/load-acceptance simulations independently checked; engineering frequency failures retained. No actual AVR, governor, switching or equipment approval.
