@@ -43,3 +43,5 @@ Generator contingency: [results](GENERATOR_CONTINGENCY_RESULTS.md), [protocol](G
 Coupled RMS dynamics: [results](COUPLED_GENERATOR_RESULTS.md), [protocol](COUPLED_GENERATOR_PROTOCOL.md), run 48837028108. Five tests, 192 cases at two timesteps and three adaptive references plus rectangular KCL endpoint checks. Numerical gates passed; 120 engineering failures retained. Actual machine/excitation parameters and physical design gates open.
 
 Coupled generator contingency: [results](COUPLED_CONTINGENCY_RESULTS.md), [protocol](COUPLED_CONTINGENCY_PROTOCOL.md), run 48839571796. Five tests, 576 cases at two steps, six adaptive references, two exact coherent reductions. Numerical checks passed; no strict whole-event duty passes. Physical design gates open.
+
+Generation architecture: [results](GENERATION_ARCHITECTURE_RESULTS.md), [protocol](GENERATION_ARCHITECTURE_PROTOCOL.md), run 48846156703. Four tests, 832 cases at two timesteps, four adaptive references and 64 nodal fault checks passed; 328 engineering failures retained. Physical design gates open.

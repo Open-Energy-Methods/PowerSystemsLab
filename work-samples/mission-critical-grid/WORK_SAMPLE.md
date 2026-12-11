@@ -54,3 +54,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Coupled generator-loss and voltage-dependent loads
 [Coupled contingency results](COUPLED_CONTINGENCY_RESULTS.md): five tests, 576 cases at two steps, six adaptive/scalar root comparisons and two exact prior coherent reductions passed numerical checks. 92 recovery passes, zero strict whole-event duty passes; 288 model stops. Worst initial current 1.733 pu PQ vs 1.595 pu conditional current-limited model. Model-form sensitivity changes 80 ms recovery classification. Actual transient withstand, UPS support, thermal service and generator N−1 continuity unqualified.
+
+## Generation architecture and online reserve
+[Architecture results](GENERATION_ARCHITECTURE_RESULTS.md): 64 static variants, 832 paired dynamic cases, four unit tests and adaptive references, 64 independent nodal fault checks passed. 504 strict engineering passes; 5×1.5 MW with charging inhibition passes all 32 sampled variants, but worst sampled bus initial current 92.162 kA. Smallest robust retain-charging capacity 10 MW. Symmetric generic model, no actual N−1 service or equipment qualification.
