@@ -33,3 +33,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Protection coordination (manufacturer-table screen)
 [MicroLogic X protection study](PROTECTION_RESULTS.md): eight tests and 72 conditional timing comparisons passed execution, not all engineering screens. Six configurations across 12 available-current cases; three configurations pass the assumed time-margin screen, one fails all, one unresolved all, one fails nine/unresolved three. Reference margin 90 ms. Hypothetical 240 mm² conductor thermal screen fails at .5 s backup clearing bound. UPS and ground pickup-only checks retain source and measurement limitations. No actual breaker selection or settings.
+
+## CT saturation and differential security
+[CT differential study](CT_DIFFERENTIAL_RESULTS.md): six tests and 108 hypothetical external-fault cases at two timesteps. 56 saturation threshold crossings, 18 false assertions at generic lower slope, zero at higher slope in tested external cases; no classification changes with refinement. Manufactured harmonic cases demonstrate limitations of simple blocking. No actual CT qualification, proprietary relay reproduction or internal-fault dependability claim.

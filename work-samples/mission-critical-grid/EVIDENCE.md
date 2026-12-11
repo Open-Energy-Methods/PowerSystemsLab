@@ -29,3 +29,5 @@ GroundingLab initial scope: [results](GROUNDING_RESULTS.md), [protocol](GROUNDIN
 Utility radial equipment duty: [results](EQUIPMENT_DUTY_RESULTS.md), 54 bus cases and 1968 terminal comparisons passed. Initial/peak/thermal numerical consistency established for bounded utility-only three-phase model. Breaking AC and DC envelope illustrative; full equipment and W4/W5 gates open.
 
 ProtectionCoordinationLab initial manufacturer-table screening: [results](PROTECTION_RESULTS.md), [protocol](PROTECTION_PROTOCOL.md). 72 timing cases executed; no full selectivity or settings approval. Stacked PR #6 depends on PR #5.
+
+CT/differential initial sensitivity: [results](CT_DIFFERENTIAL_RESULTS.md), [protocol](CT_DIFFERENTIAL_PROTOCOL.md). Six tests, 108 cases x two timesteps, four manufactured harmonic examples. Numerical gate passed; actual CT and relay qualification open.
