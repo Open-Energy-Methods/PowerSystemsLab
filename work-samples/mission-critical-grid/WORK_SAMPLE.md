@@ -36,3 +36,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## CT saturation and differential security
 [CT differential study](CT_DIFFERENTIAL_RESULTS.md): six tests and 108 hypothetical external-fault cases at two timesteps. 56 saturation threshold crossings, 18 false assertions at generic lower slope, zero at higher slope in tested external cases; no classification changes with refinement. Manufactured harmonic cases demonstrate limitations of simple blocking. No actual CT qualification, proprietary relay reproduction or internal-fault dependability claim.
+
+## Literature-derived multiple-source short circuits
+[Published benchmark and multi-source study](MULTI_SOURCE_RESULTS.md): Boutsika & Papathanassiou Table 2 reconstructed five source contributions and 299.28 MVA hybrid total within .5% (actual combined 299.306 MVA). Thurner/Braun-inspired source-resolved network verified via augmented nodal equations and four native synthetic comparisons; 48 campus-inspired source/impedance cases. Two-generator representative 60.376 kA exceeds utility-only 51.613 kA; hypothetical overlap 103.963 kA. No actual source paralleling, generator/UPS dynamic qualification or equipment approval.
