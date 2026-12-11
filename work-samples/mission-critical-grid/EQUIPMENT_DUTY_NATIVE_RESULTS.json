@@ -1,0 +1,571 @@
+{
+  "run": 47289738331,
+  "job": 144894982962,
+  "tested_head": "07390d4fe092f0e99e6d6b3bd4868eaf9c2d92f2",
+  "classification": "successful native verification; summary extracted from log; full rows in artifact",
+  "states": 54,
+  "max_relative_error": 8.808204019405982e-14,
+  "branch_comparisons": 1968,
+  "max_branch_error_ka": 1.0125233984581428e-13,
+  "normal_max": [
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "MV-A",
+      "z_ohm": [
+        0.06333739352209003,
+        1.31476721044962
+      ],
+      "ik_a": 9649.611639801582,
+      "kappa": 1.868127546213047,
+      "peak_a": 25493.61114077001,
+      "breaking_ac_a": 9649.611639801582,
+      "contact_s": 0.05,
+      "dc_envelope_a": 6403.074412775063,
+      "tau_s": 0.06607524841868304,
+      "thermal_a": 12452.6022322099,
+      "i2t_a2s": 15506730.235363899,
+      "clearing_s": 0.1,
+      "m": 0.6653309817078377,
+      "native": {
+        "ik_a": 9649.611639801642,
+        "peak_a": 25493.611140770707,
+        "thermal_a": 12452.60223221064
+      },
+      "errors": {
+        "ik_a": 6.220628617780057e-15,
+        "peak_a": 2.7398704997291006e-14,
+        "thermal_a": 5.945172530511168e-14
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 27.537472622293887,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 16,
+            "hypothetical_peak_ka": 40,
+            "hypothetical_1s_ka": 16,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 25,
+            "hypothetical_peak_ka": 63,
+            "hypothetical_1s_ka": 25,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "MV-A",
+      "z_ohm": [
+        0.06333739352209003,
+        1.31476721044962
+      ],
+      "ik_a": 9649.611639801582,
+      "kappa": 1.868127546213047,
+      "peak_a": 25493.61114077001,
+      "breaking_ac_a": 9649.611639801582,
+      "contact_s": 0.05,
+      "dc_envelope_a": 6403.074412775063,
+      "tau_s": 0.06607524841868304,
+      "thermal_a": 10309.407617687277,
+      "i2t_a2s": 53141942.71381423,
+      "clearing_s": 0.5,
+      "m": 0.14142597809087493,
+      "native": {
+        "ik_a": 9649.611639801642,
+        "peak_a": 25493.611140770707,
+        "thermal_a": 10309.407617687546
+      },
+      "errors": {
+        "ik_a": 6.220628617780057e-15,
+        "peak_a": 2.7398704997291006e-14,
+        "thermal_a": 2.6113084447540654e-14
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 50.977986269111355,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 16,
+            "hypothetical_peak_ka": 40,
+            "hypothetical_1s_ka": 16,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 25,
+            "hypothetical_peak_ka": 63,
+            "hypothetical_1s_ka": 25,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "MV-A",
+      "z_ohm": [
+        0.06333739352209003,
+        1.31476721044962
+      ],
+      "ik_a": 9649.611639801582,
+      "kappa": 1.868127546213047,
+      "peak_a": 25493.61114077001,
+      "breaking_ac_a": 9649.611639801582,
+      "contact_s": 0.05,
+      "dc_envelope_a": 6403.074412775063,
+      "tau_s": 0.06607524841868304,
+      "thermal_a": 9984.961184965561,
+      "i2t_a2s": 99699449.86526887,
+      "clearing_s": 1,
+      "m": 0.07071304007864694,
+      "native": {
+        "ik_a": 9649.611639801642,
+        "peak_a": 25493.611140770707,
+        "thermal_a": 9984.961184965727
+      },
+      "errors": {
+        "ik_a": 6.220628617780057e-15,
+        "peak_a": 2.7398704997291006e-14,
+        "thermal_a": 1.65777345205818e-14
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 69.82490339136756,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 16,
+            "hypothetical_peak_ka": 40,
+            "hypothetical_1s_ka": 16,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 25,
+            "hypothetical_peak_ka": 63,
+            "hypothetical_1s_ka": 25,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "B01-A-MV",
+      "z_ohm": [
+        0.16333739352209004,
+        1.3647672104496202
+      ],
+      "ik_a": 9240.919675330815,
+      "kappa": 1.7043763989307028,
+      "peak_a": 22273.871242783454,
+      "breaking_ac_a": 9240.919675330815,
+      "contact_s": 0.05,
+      "dc_envelope_a": 1994.2385949831591,
+      "tau_s": 0.02659641408853733,
+      "thermal_a": 10475.696951001075,
+      "i2t_a2s": 10974022.660921322,
+      "clearing_s": 0.1,
+      "m": 0.2850956755643915,
+      "native": {
+        "ik_a": 9240.91967533088,
+        "peak_a": 22273.871242784007,
+        "thermal_a": 10475.696951001291
+      },
+      "errors": {
+        "ik_a": 7.086266392127966e-15,
+        "peak_a": 2.4826074131909102e-14,
+        "thermal_a": 2.0663039417274444e-14
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 23.165777932059232,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 16,
+            "hypothetical_peak_ka": 40,
+            "hypothetical_1s_ka": 16,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 25,
+            "hypothetical_peak_ka": 63,
+            "hypothetical_1s_ka": 25,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "B01-A-MV",
+      "z_ohm": [
+        0.16333739352209004,
+        1.3647672104496202
+      ],
+      "ik_a": 9240.919675330815,
+      "kappa": 1.7043763989307028,
+      "peak_a": 22273.871242783454,
+      "breaking_ac_a": 9240.919675330815,
+      "contact_s": 0.05,
+      "dc_envelope_a": 1994.2385949831591,
+      "tau_s": 0.02659641408853733,
+      "thermal_a": 9500.954026572274,
+      "i2t_a2s": 45134063.70751995,
+      "clearing_s": 0.5,
+      "m": 0.05707071842900872,
+      "native": {
+        "ik_a": 9240.91967533088,
+        "peak_a": 22273.871242784007,
+        "thermal_a": 9500.954026572372
+      },
+      "errors": {
+        "ik_a": 7.086266392127966e-15,
+        "peak_a": 2.4826074131909102e-14,
+        "thermal_a": 1.0338480484881762e-14
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 46.9803427967195,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 16,
+            "hypothetical_peak_ka": 40,
+            "hypothetical_1s_ka": 16,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 25,
+            "hypothetical_peak_ka": 63,
+            "hypothetical_1s_ka": 25,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "B01-A-MV",
+      "z_ohm": [
+        0.16333739352209004,
+        1.3647672104496202
+      ],
+      "ik_a": 9240.919675330815,
+      "kappa": 1.7043763989307028,
+      "peak_a": 22273.871242783454,
+      "breaking_ac_a": 9240.919675330815,
+      "contact_s": 0.05,
+      "dc_envelope_a": 1994.2385949831591,
+      "tau_s": 0.02659641408853733,
+      "thermal_a": 9371.838769978815,
+      "i2t_a2s": 87831361.93047802,
+      "clearing_s": 1,
+      "m": 0.028535359214504376,
+      "native": {
+        "ik_a": 9240.91967533088,
+        "peak_a": 22273.871242784007,
+        "thermal_a": 9371.838769978898
+      },
+      "errors": {
+        "ik_a": 7.086266392127966e-15,
+        "peak_a": 2.4826074131909102e-14,
+        "thermal_a": 8.928185238434117e-15
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 65.53733405579591,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 16,
+            "hypothetical_peak_ka": 40,
+            "hypothetical_1s_ka": 16,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 25,
+            "hypothetical_peak_ka": 63,
+            "hypothetical_1s_ka": 25,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "B01-A-LV",
+      "z_ohm": [
+        0.0007112087133877474,
+        0.0043669475543613
+      ],
+      "ik_a": 57415.55006454237,
+      "kappa": 1.6212238494278064,
+      "peak_a": 131639.8902814301,
+      "breaking_ac_a": 57415.55006454237,
+      "contact_s": 0.05,
+      "dc_envelope_a": 6288.1216674813895,
+      "tau_s": 0.01954479118201529,
+      "thermal_a": 63158.161737451934,
+      "i2t_a2s": 398895339.40541375,
+      "clearing_s": 0.1,
+      "m": 0.21004048878127646,
+      "native": {
+        "ik_a": 57415.5500645424,
+        "peak_a": 131639.89028143045,
+        "thermal_a": 63158.161737452036
+      },
+      "errors": {
+        "ik_a": 6.336225644450263e-16,
+        "peak_a": 2.6530405391113515e-15,
+        "thermal_a": 1.6128304528876803e-15
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 139.66688385989198,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 65,
+            "hypothetical_peak_ka": 143,
+            "hypothetical_1s_ka": 65,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 85,
+            "hypothetical_peak_ka": 187,
+            "hypothetical_1s_ka": 85,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "B01-A-LV",
+      "z_ohm": [
+        0.0007112087133877474,
+        0.0043669475543613
+      ],
+      "ik_a": 57415.55006454237,
+      "kappa": 1.6212238494278064,
+      "peak_a": 131639.8902814301,
+      "breaking_ac_a": 57415.55006454237,
+      "contact_s": 0.05,
+      "dc_envelope_a": 6288.1216674813895,
+      "tau_s": 0.01954479118201529,
+      "thermal_a": 58609.18987939255,
+      "i2t_a2s": 1717518569.1593451,
+      "clearing_s": 0.5,
+      "m": 0.04201117617183523,
+      "native": {
+        "ik_a": 57415.5500645424,
+        "peak_a": 131639.89028143045,
+        "thermal_a": 58609.189879392594
+      },
+      "errors": {
+        "ik_a": 6.336225644450263e-16,
+        "peak_a": 2.6530405391113515e-15,
+        "thermal_a": 7.44861783193667e-16
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 289.8108783466325,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 65,
+            "hypothetical_peak_ka": 143,
+            "hypothetical_1s_ka": 65,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 85,
+            "hypothetical_peak_ka": 187,
+            "hypothetical_1s_ka": 85,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    },
+    {
+      "outage": null,
+      "case": "max",
+      "bus": "B01-A-LV",
+      "z_ohm": [
+        0.0007112087133877474,
+        0.0043669475543613
+      ],
+      "ik_a": 57415.55006454237,
+      "kappa": 1.6212238494278064,
+      "peak_a": 131639.8902814301,
+      "breaking_ac_a": 57415.55006454237,
+      "contact_s": 0.05,
+      "dc_envelope_a": 6288.1216674813895,
+      "tau_s": 0.01954479118201529,
+      "thermal_a": 58015.43987393641,
+      "i2t_a2s": 3365791263.7663307,
+      "clearing_s": 1,
+      "m": 0.021005588085917615,
+      "native": {
+        "ik_a": 57415.5500645424,
+        "peak_a": 131639.89028143045,
+        "thermal_a": 58015.43987393645
+      },
+      "errors": {
+        "ik_a": 6.336225644450263e-16,
+        "peak_a": 2.6530405391113515e-15,
+        "thermal_a": 6.270707961530228e-16
+      },
+      "screen": {
+        "adiabatic_k143_mm2": 405.7023767408141,
+        "withstand": [
+          {
+            "hypothetical_ac_ka": 65,
+            "hypothetical_peak_ka": 143,
+            "hypothetical_1s_ka": 65,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          },
+          {
+            "hypothetical_ac_ka": 85,
+            "hypothetical_peak_ka": 187,
+            "hypothetical_1s_ka": 85,
+            "ac_screen": true,
+            "peak_screen": true,
+            "thermal_screen": true
+          }
+        ]
+      }
+    }
+  ],
+  "restored_lv_path": [
+    {
+      "outage": [
+        "hv_transformer",
+        "B"
+      ],
+      "case": "max",
+      "fault_bus": "B01-B-LV",
+      "kind": "line",
+      "device": "F01-B",
+      "terminal": "from_bus",
+      "native_ka": 1.1483110012908462,
+      "reference_ka": 1.1483110012908453,
+      "error_ka": 8.881784197001252e-16
+    },
+    {
+      "outage": [
+        "hv_transformer",
+        "B"
+      ],
+      "case": "max",
+      "fault_bus": "B01-B-LV",
+      "kind": "line",
+      "device": "F01-B",
+      "terminal": "to_bus",
+      "native_ka": 1.1483110012908462,
+      "reference_ka": 1.1483110012908453,
+      "error_ka": 8.881784197001252e-16
+    },
+    {
+      "outage": [
+        "hv_transformer",
+        "B"
+      ],
+      "case": "max",
+      "fault_bus": "B01-B-LV",
+      "kind": "trafo",
+      "device": "T-HV-A",
+      "terminal": "hv_bus",
+      "native_ka": 0.20878381841651988,
+      "reference_ka": 0.20878381841651733,
+      "error_ka": 2.55351295663786e-15
+    },
+    {
+      "outage": [
+        "hv_transformer",
+        "B"
+      ],
+      "case": "max",
+      "fault_bus": "B01-B-LV",
+      "kind": "trafo",
+      "device": "T-HV-A",
+      "terminal": "lv_bus",
+      "native_ka": 1.1483110012908595,
+      "reference_ka": 1.1483110012908453,
+      "error_ka": 1.4210854715202004e-14
+    },
+    {
+      "outage": [
+        "hv_transformer",
+        "B"
+      ],
+      "case": "max",
+      "fault_bus": "B01-B-LV",
+      "kind": "trafo",
+      "device": "T-B01-B",
+      "terminal": "hv_bus",
+      "native_ka": 1.1483110012908457,
+      "reference_ka": 1.1483110012908453,
+      "error_ka": 4.440892098500626e-16
+    },
+    {
+      "outage": [
+        "hv_transformer",
+        "B"
+      ],
+      "case": "max",
+      "fault_bus": "B01-B-LV",
+      "kind": "trafo",
+      "device": "T-B01-B",
+      "terminal": "lv_bus",
+      "native_ka": 57.41555006454227,
+      "reference_ka": 57.41555006454226,
+      "error_ka": 1.4210854715202004e-14
+    },
+    {
+      "outage": [
+        "hv_transformer",
+        "B"
+      ],
+      "case": "max",
+      "fault_bus": "B01-B-LV",
+      "kind": "switch",
+      "device": "MV coupler",
+      "terminal": "through",
+      "native_ka": null,
+      "reference_ka": 1.1483110012908453,
+      "error_ka": null
+    }
+  ]
+}
