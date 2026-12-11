@@ -45,3 +45,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Generator restoration and UPS ramp-in
 [Restoration study](GENERATOR_RESTORATION_RESULTS.md): Cummins T016 and Galaxy VX 1500 kW pp56–57 motivate 432 synthetic cases at two timesteps, 12 adaptive reference cases; numerical checks passed. 74/432 passed illustrative engineering criteria; two 20 s ramp schedules pass all 12 sampled parameter variants with explicit sharing. Active demand 4.710208 MW, no actual voltage, reserve, battery, engine/AVR or OEM transfer qualification.
+
+## Generator-loss contingency and priority shedding
+[Contingency results](GENERATOR_CONTINGENCY_RESULTS.md): Cummins T016-informed 864 cases at two timesteps and six adaptive reference comparisons, four tests passed. 136 pass the illustrative engineering screen; 728 failures retained. Charge-only and single UPS battery transfer cannot balance surviving capacity. Eight sampled policy/trigger groups pass all 12 rated-capacity variants at assumed 20 ms additional delay; derating fails reserve gate. Conditional battery bridge retains low-priority IT temporarily at battery energy cost. No actual UPS, breaker, generator, cooling or continuity qualification.
