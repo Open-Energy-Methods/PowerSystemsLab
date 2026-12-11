@@ -1,0 +1,91 @@
+{
+  "run": 48807123463,
+  "job": 150060394268,
+  "tested_head": "610fb2e91f98822b0108f5f904da87d84ca88597",
+  "classification": "synthetic CT and generic differential element sensitivity; not OEM qualification",
+  "cases": 108,
+  "summary": {
+    "0.1": {
+      "cases": 36,
+      "saturated": 4,
+      "low_asserted": 0,
+      "high_asserted": 0
+    },
+    "0.5": {
+      "cases": 36,
+      "saturated": 22,
+      "low_asserted": 4,
+      "high_asserted": 0
+    },
+    "1.0": {
+      "cases": 36,
+      "saturated": 30,
+      "low_asserted": 14,
+      "high_asserted": 0
+    }
+  },
+  "max_ratio_step_difference": 0.00029557898585830245,
+  "classification_changes": 0,
+  "harmonic_cases": [
+    {
+      "case": "internal_fundamental",
+      "h2_ratio": 1.100905539426175e-16,
+      "unblocked_asserted": true,
+      "simple_harmonic_block": false,
+      "asserted_after_block": true
+    },
+    {
+      "case": "synthetic_inrush_low_h2",
+      "h2_ratio": 0.05000000000000003,
+      "unblocked_asserted": true,
+      "simple_harmonic_block": false,
+      "asserted_after_block": true
+    },
+    {
+      "case": "synthetic_inrush_high_h2",
+      "h2_ratio": 0.25,
+      "unblocked_asserted": true,
+      "simple_harmonic_block": true,
+      "asserted_after_block": false
+    },
+    {
+      "case": "synthetic_internal_with_h2",
+      "h2_ratio": 0.25,
+      "unblocked_asserted": true,
+      "simple_harmonic_block": true,
+      "asserted_after_block": false
+    }
+  ],
+  "example_parameters": {
+    "0.1": {
+      "case": "max",
+      "R_ohm": 0.1,
+      "knee_vs": 0.2,
+      "initial_fraction": -0.6,
+      "theta_rad": 1.5707963267948966,
+      "saturation_ms": 10.025,
+      "max_instant_error_a": 36.720810032763936,
+      "max_ratio": 0.08803415299255092,
+      "low_asserted": false,
+      "high_asserted": false,
+      "fine_max_ratio": 0.08802766174752262,
+      "step_difference": 0.000006491245028300563,
+      "classification_changed": false
+    },
+    "1.0": {
+      "case": "max",
+      "R_ohm": 1,
+      "knee_vs": 0.2,
+      "initial_fraction": -0.6,
+      "theta_rad": 1.5707963267948966,
+      "saturation_ms": 4.3500000000000005,
+      "max_instant_error_a": 147.35373412997868,
+      "max_ratio": 0.4948056037498684,
+      "low_asserted": true,
+      "high_asserted": false,
+      "fine_max_ratio": 0.4951011827357267,
+      "step_difference": 0.00029557898585830245,
+      "classification_changed": false
+    }
+  }
+}

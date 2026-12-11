@@ -27,3 +27,11 @@ Application-focused extension: [68-bus study protocol](DISTRIBUTION_STUDY_PROTOC
 GroundingLab initial scope: [results](GROUNDING_RESULTS.md), [protocol](GROUNDING_PROTOCOL.md). 30 native comparisons and 112 independent phase-domain checks pass; local hypothetical zero-sequence equivalents only. Full W4/W5/grounding design qualification open.
 
 Utility radial equipment duty: [results](EQUIPMENT_DUTY_RESULTS.md), 54 bus cases and 1968 terminal comparisons passed. Initial/peak/thermal numerical consistency established for bounded utility-only three-phase model. Breaking AC and DC envelope illustrative; full equipment and W4/W5 gates open.
+
+ProtectionCoordinationLab initial manufacturer-table screening: [results](PROTECTION_RESULTS.md), [protocol](PROTECTION_PROTOCOL.md). 72 timing cases executed; no full selectivity or settings approval. Stacked PR #6 depends on PR #5.
+
+CT/differential initial sensitivity: [results](CT_DIFFERENTIAL_RESULTS.md), [protocol](CT_DIFFERENTIAL_PROTOCOL.md). Six tests, 108 cases x two timesteps, four manufactured harmonic examples. Numerical gate passed; actual CT and relay qualification open.
+
+B08/B09 and AGN005 multi-source implementation: [results](MULTI_SOURCE_RESULTS.md), [protocol](MULTI_SOURCE_PROTOCOL.md). Published reduced-impedance reconstruction, 5 tests, 48 synthetic operating cases and 4 native equivalent comparisons passed. Actual transfer, generator dynamics and equipment gates open.
+
+Literature mitigation and generator dynamics: [results](MITIGATION_RECOVERY_RESULTS.md), [mitigation/recovery protocol](MITIGATION_RECOVERY_PROTOCOL.md), [load protocol](GENERATOR_LOAD_PROTOCOL.md). Runs 48817326970 and 48817532374 passed numerical checks; published reactor reconstruction, 216 load flows, 54 fault comparisons, six digitised-envelope integrals, 96 paired generator simulations. Physical design gates remain open.

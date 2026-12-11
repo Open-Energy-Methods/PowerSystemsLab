@@ -1,0 +1,26 @@
+name: Manufacturer-table protection screening
+on:
+  pull_request:
+    paths:
+      - 'work-samples/mission-critical-grid/protection_coordination.py'
+      - 'work-samples/mission-critical-grid/test_protection_coordination.py'
+      - 'work-samples/mission-critical-grid/micrologic_x_data.json'
+      - '.github/workflows/protection-coordination.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s work-samples/mission-critical-grid -p 'test_protection_coordination.py' -v
+      - run: python work-samples/mission-critical-grid/protection_coordination.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: protection-coordination
+          path: protection-coordination-results.json
