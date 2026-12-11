@@ -90,7 +90,7 @@ def simulate(rows,dt=.01,trace_indices=()):
             assert abs(energy[i]-expected)<1e-7
         flags=dict(stopped=not bool(active[i]),nadir=bool(low[i]<FLOOR),peak=bool(high[i]>CEILING),
           final_frequency=not bool(active[i]) or abs(freq-50)>.05,
-          final_balance=not bool(active[i]) or abs(CAP*y[i,1]-final_load)>.005,
+          final_balance=bool(not bool(active[i]) or abs(CAP*y[i,1]-final_load)>.005),
           reserve=bool(final_load>cap[i]*(1-RESERVE)+1e-10))
         out.append(dict(r,final_load_mw=float(final_load),reserve_mw=float(cap[i]-final_load),
           nadir_hz=float(low[i]),peak_hz=float(high[i]),final_hz=freq if active[i] else None,

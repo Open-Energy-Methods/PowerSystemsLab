@@ -17,6 +17,7 @@ class Contingency(unittest.TestCase):
         r=dict(H=1.5,T=.6,R=.03,capacity_mw=2.5,trigger='trip',delay_s=.02,action_s=.02,uf_cross_s=.05)
         a,_=simulate([dict(r,policy='direct_priority'),dict(r,policy='bridge15')])
         self.assertTrue(all(x['stopped_s'] is None for x in a))
+        json.dumps(a,allow_nan=False)
         self.assertGreater(a[1]['battery_kwh'],0)
         self.assertLess(a[1]['unserved_it_kwh'],a[0]['unserved_it_kwh'])
         self.assertAlmostEqual(a[1]['battery_kwh'],plan('bridge15',2.5)[1]*15/3.6,places=7)
