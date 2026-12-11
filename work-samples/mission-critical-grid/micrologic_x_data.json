@@ -1,0 +1,143 @@
+{
+  "classification": "manufacturer table anchors, IEC MicroLogic X 6.0, not breaker model selection",
+  "source": "Schneider Electric DOCA0102 online guide, retrieved 2026-12-11",
+  "references": {
+    "L": "https://productinfo.se.com/micrologicxuserguide/viewer?docidentity=D-SE-0050094&extension=xml&lang=en&manualidentity=D-SE-0050074",
+    "S": "https://productinfo.se.com/micrologicxuserguide/doca0102-micrologic-x/English/TPC_ShortTimeOvercurrent_b5effd44_T001599592.xml",
+    "I": "https://productinfo.se.com/micrologicxuserguide/doca0102-micrologic-x/English/TPC_InstantaneousOvercurrent_b5effd44_T001599593.xml",
+    "G": "https://productinfo.se.com/micrologicxuserguide/doca0102-micrologic-x/English/TPC_GroundFault_b5effd44_T001599596.xml",
+    "override": "https://productinfo.se.com/masterpact-mtz/viewer?docidentity=SelectingMasterpactMTZ2MTZ3CircuitB-B2C6C902&extension=xml&lang=en&manualidentity=DocumentTypeProductFamilyNameSpecif-89759F44"
+  },
+  "L": {
+    "ir_fraction": [
+      0.4,
+      1
+    ],
+    "tr_range_s": [
+      0.5,
+      24
+    ],
+    "tr_step_s": 0.5,
+    "no_trip_below_ir": 1.05,
+    "trip_above_ir": 1.2,
+    "anchor_tr_s": [
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "anchor_1p5_ir_s": [
+      12.5,
+      25,
+      50,
+      100,
+      200,
+      300,
+      400,
+      500,
+      600
+    ],
+    "anchor_7p2_ir_s": [
+      0.34,
+      0.69,
+      1.38,
+      2.7,
+      5.5,
+      8.3,
+      11,
+      13.8,
+      16.6
+    ]
+  },
+  "S": {
+    "isd_ir": [
+      1.5,
+      10
+    ],
+    "step_ir": 0.5,
+    "pickup_tol": 0.1,
+    "delay_s": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "nontrip_s": [
+      0.02,
+      0.08,
+      0.14,
+      0.23,
+      0.35
+    ],
+    "max_break_s": [
+      0.08,
+      0.14,
+      0.2,
+      0.32,
+      0.5
+    ],
+    "table_reference_ir": 10
+  },
+  "I": {
+    "ii_in": [
+      2,
+      15
+    ],
+    "step_in": 0.5,
+    "pickup_tol": 0.1,
+    "standard": {
+      "nontrip_s": 0.02,
+      "max_break_s": 0.05
+    },
+    "fast": {
+      "nontrip_s": 0,
+      "max_break_s": 0.03
+    },
+    "table_reference_pickup": 2
+  },
+  "G": {
+    "ig_in_above400": [
+      0.2,
+      1
+    ],
+    "step_a": 10,
+    "pickup_tol": 0.1,
+    "delay_s": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "nontrip_s": [
+      0.02,
+      0.08,
+      0.14,
+      0.23,
+      0.36
+    ],
+    "max_break_s": [
+      0.08,
+      0.14,
+      0.2,
+      0.32,
+      0.5
+    ]
+  },
+  "ZSI": {
+    "unrestrained_max_break_s": 0.08
+  },
+  "limitations": [
+    "S timing table at 10 Ir, definite-time extension above 10 Ir is screening assumption",
+    "I timing at 2 threshold; use conservative 2 x upper pickup for screening, not guaranteed curve at every current",
+    "L times cold-state trip times not breaker clearing bounds; no thermal memory model",
+    "G pickup only; sensor configuration and self power not qualified",
+    "exact frame override, Icw, selectivity tables and installed ratings not qualified"
+  ]
+}
