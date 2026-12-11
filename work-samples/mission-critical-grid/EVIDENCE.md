@@ -41,3 +41,5 @@ Generator restoration: [results](GENERATOR_RESTORATION_RESULTS.md), [protocol](G
 Generator contingency: [results](GENERATOR_CONTINGENCY_RESULTS.md), [protocol](GENERATOR_CONTINGENCY_PROTOCOL.md), run 48827053697. Four tests, 864 cases at two timesteps and six adaptive references; failed initial JSON export recorded. Numerical gate passed; 728 engineering failures retained. No actual controller or service qualification.
 
 Coupled RMS dynamics: [results](COUPLED_GENERATOR_RESULTS.md), [protocol](COUPLED_GENERATOR_PROTOCOL.md), run 48837028108. Five tests, 192 cases at two timesteps and three adaptive references plus rectangular KCL endpoint checks. Numerical gates passed; 120 engineering failures retained. Actual machine/excitation parameters and physical design gates open.
+
+Coupled generator contingency: [results](COUPLED_CONTINGENCY_RESULTS.md), [protocol](COUPLED_CONTINGENCY_PROTOCOL.md), run 48839571796. Five tests, 576 cases at two steps, six adaptive references, two exact coherent reductions. Numerical checks passed; no strict whole-event duty passes. Physical design gates open.

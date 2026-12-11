@@ -51,3 +51,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Coupled voltage-frequency and reactive sharing
 [Coupled RMS results](COUPLED_GENERATOR_RESULTS.md): Cummins T016 and STAMFORD representative reactance motivate classical two-machine AC network and separate P/Q control. 192 cases at two steps, five tests, three adaptive and rectangular KCL endpoint comparisons passed numerical gates. 72/192 engineering passes, including all 32 sampled explicit sharing cases with 20 s ramp. No model stops; 120 engineering failures retained. Generic controlled EMF only, no identified AVR, actual generator pairing, full capability curve or generator-loss voltage qualification.
+
+## Coupled generator-loss and voltage-dependent loads
+[Coupled contingency results](COUPLED_CONTINGENCY_RESULTS.md): five tests, 576 cases at two steps, six adaptive/scalar root comparisons and two exact prior coherent reductions passed numerical checks. 92 recovery passes, zero strict whole-event duty passes; 288 model stops. Worst initial current 1.733 pu PQ vs 1.595 pu conditional current-limited model. Model-form sensitivity changes 80 ms recovery classification. Actual transient withstand, UPS support, thermal service and generator N−1 continuity unqualified.
