@@ -42,3 +42,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Literature mitigation and generator dynamics
 [Mitigation/recovery/load acceptance](MITIGATION_RECOVERY_RESULTS.md): reproduce published WF3 reactor fault level 24.47→16.2 MVA; 216 native campus load flows, 54 fault comparisons, five feasible mitigation alternatives under sampled constraints. Closed-tie sensitivity doubles MV initial current. Digitised OEM generator terminal envelope shows substantial excitation recovery and AC heating above fixed-field model. 96 coherent-bus droop/load-acceptance simulations independently checked; engineering frequency failures retained. No actual AVR, governor, switching or equipment approval.
+
+## Generator restoration and UPS ramp-in
+[Restoration study](GENERATOR_RESTORATION_RESULTS.md): Cummins T016 and Galaxy VX 1500 kW pp56–57 motivate 432 synthetic cases at two timesteps, 12 adaptive reference cases; numerical checks passed. 74/432 passed illustrative engineering criteria; two 20 s ramp schedules pass all 12 sampled parameter variants with explicit sharing. Active demand 4.710208 MW, no actual voltage, reserve, battery, engine/AVR or OEM transfer qualification.

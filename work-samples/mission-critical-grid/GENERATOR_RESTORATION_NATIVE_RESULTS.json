@@ -1,0 +1,924 @@
+{
+  "run": 48821749225,
+  "job": 150112190139,
+  "tested_head": "07c0ec60369454767bed476f313d03b11fc176b6",
+  "classification": "synthetic generic controls and assumed UPS input ramp; not OEM controller validation",
+  "cases": 432,
+  "passed": 74,
+  "summaries": [
+    {
+      "mode": "droop",
+      "ramp": 1,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 44.634168313414946,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 3.0509065550906573,
+      "full_charge_time_s": 6
+    },
+    {
+      "mode": "droop",
+      "ramp": 1,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 45.16665421400431,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 3.0509065550906573,
+      "full_charge_time_s": 16
+    },
+    {
+      "mode": "droop",
+      "ramp": 3,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.6675694084083,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 3.9225941422594164,
+      "full_charge_time_s": 8
+    },
+    {
+      "mode": "droop",
+      "ramp": 3,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.759070880499365,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 3.9225941422594164,
+      "full_charge_time_s": 18
+    },
+    {
+      "mode": "droop",
+      "ramp": 5,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.849361453021984,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227575,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 4.794281729428175,
+      "full_charge_time_s": 10
+    },
+    {
+      "mode": "droop",
+      "ramp": 5,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.77735284790738,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 4.794281729428175,
+      "full_charge_time_s": 20
+    },
+    {
+      "mode": "droop",
+      "ramp": 10,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.85678931482644,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 6.973500697350071,
+      "full_charge_time_s": 15
+    },
+    {
+      "mode": "droop",
+      "ramp": 10,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.7777493226194,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 6.973500697350071,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "droop",
+      "ramp": 20,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.828524348150914,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.0102078726227504,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "droop",
+      "ramp": 20,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.777948746053745,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.010207872622921,
+      "max_final_sharing_error": 0.11591685095094617,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 35
+    },
+    {
+      "mode": "droop",
+      "ramp": 30,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.8119291972829,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.010207872622935,
+      "max_final_sharing_error": 0.11591685095092841,
+      "battery_kwh": 15.690376569037658,
+      "full_charge_time_s": 35
+    },
+    {
+      "mode": "droop",
+      "ramp": 30,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.77804731727312,
+      "worst_peak": 50,
+      "max_final_frequency_error": 2.010207872668609,
+      "max_final_sharing_error": 0.11591685095090642,
+      "battery_kwh": 15.690376569037658,
+      "full_charge_time_s": 45
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 1,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 44.72982848204593,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.11215064480700221,
+      "max_final_sharing_error": 0.11569616358188561,
+      "battery_kwh": 3.0509065550906573,
+      "full_charge_time_s": 6
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 1,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 45.25502566083074,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.09516133958867812,
+      "max_final_sharing_error": 0.11574849507764562,
+      "battery_kwh": 3.0509065550906573,
+      "full_charge_time_s": 16
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 3,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 47.992465115777776,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03968002184446817,
+      "max_final_sharing_error": 0.1156930925698263,
+      "battery_kwh": 3.9225941422594164,
+      "full_charge_time_s": 8
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 3,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 48.06122274796645,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03835879395780495,
+      "max_final_sharing_error": 0.11580738985529615,
+      "battery_kwh": 3.9225941422594164,
+      "full_charge_time_s": 18
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 5,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 48.30720631734193,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03645938591927944,
+      "max_final_sharing_error": 0.11569034077590978,
+      "battery_kwh": 4.794281729428175,
+      "full_charge_time_s": 10
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 5,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 48.36133853301799,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03436600328953432,
+      "max_final_sharing_error": 0.1157357414684208,
+      "battery_kwh": 4.794281729428175,
+      "full_charge_time_s": 20
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 10,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 48.6472832009576,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03771575796469051,
+      "max_final_sharing_error": 0.11568431333715523,
+      "battery_kwh": 6.973500697350071,
+      "full_charge_time_s": 15
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 10,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 48.7869829902803,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03352303995610839,
+      "max_final_sharing_error": 0.11573045206460986,
+      "battery_kwh": 6.973500697350071,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 20,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 48.909796030903145,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04469524919287693,
+      "max_final_sharing_error": 0.11569309010553619,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 20,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 49.18398770735757,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04350199447162595,
+      "max_final_sharing_error": 0.10934087200141229,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 35
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 30,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 49.12076285339236,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.052741077442455264,
+      "max_final_sharing_error": 0.11557379745883711,
+      "battery_kwh": 15.690376569037658,
+      "full_charge_time_s": 35
+    },
+    {
+      "mode": "frequency_integral",
+      "ramp": 30,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 2,
+      "worst_nadir": 49.372023828658335,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.05791273488483739,
+      "max_final_sharing_error": 0.07407791219059978,
+      "battery_kwh": 15.690376569037658,
+      "full_charge_time_s": 45
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 1,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 44.783350396466204,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.10305554636760661,
+      "max_final_sharing_error": 0.001038222370186026,
+      "battery_kwh": 3.0509065550906573,
+      "full_charge_time_s": 6
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 1,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 45.301013201920405,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.08682654871281414,
+      "max_final_sharing_error": 0.0008611266194706868,
+      "battery_kwh": 3.0509065550906573,
+      "full_charge_time_s": 16
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 3,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 48.305686913276766,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.02952213907541079,
+      "max_final_sharing_error": 0.00031630990951192484,
+      "battery_kwh": 3.9225941422594164,
+      "full_charge_time_s": 8
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 3,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 48.32366912954221,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.030083095893338907,
+      "max_final_sharing_error": 0.00033006588041883944,
+      "battery_kwh": 3.9225941422594164,
+      "full_charge_time_s": 18
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 5,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 48.59258007526877,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.028055500602278016,
+      "max_final_sharing_error": 0.00031317984905154805,
+      "battery_kwh": 4.794281729428175,
+      "full_charge_time_s": 10
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 5,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 0,
+      "worst_nadir": 48.60097089113069,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.029724947017911063,
+      "max_final_sharing_error": 0.00033908767439982945,
+      "battery_kwh": 4.794281729428175,
+      "full_charge_time_s": 20
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 10,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 48.87269574947939,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03142996906767337,
+      "max_final_sharing_error": 0.0003623646810068104,
+      "battery_kwh": 6.973500697350071,
+      "full_charge_time_s": 15
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 10,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 48.878635185220276,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.03352303995610839,
+      "max_final_sharing_error": 0.0003967637553150549,
+      "battery_kwh": 6.973500697350071,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 20,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 12,
+      "worst_nadir": 49.12230483679309,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04021191154902226,
+      "max_final_sharing_error": 0.0004998621653182767,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 20,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 12,
+      "worst_nadir": 49.184141473616336,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04350199447162595,
+      "max_final_sharing_error": 0.0005605048397013812,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 35
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 30,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 49.26745482451644,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.052741077442455264,
+      "max_final_sharing_error": 0.0007160401925586646,
+      "battery_kwh": 15.690376569037658,
+      "full_charge_time_s": 35
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 30,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 6,
+      "worst_nadir": 49.37202382865834,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.05791273488483739,
+      "max_final_sharing_error": 0.0008229481262868044,
+      "battery_kwh": 15.690376569037658,
+      "full_charge_time_s": 45
+    }
+  ],
+  "robust": [
+    {
+      "mode": "frequency_and_share",
+      "ramp": 20,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 12,
+      "worst_nadir": 49.12230483679309,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04021191154902226,
+      "max_final_sharing_error": 0.0004998621653182767,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 20,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 12,
+      "worst_nadir": 49.184141473616336,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04350199447162595,
+      "max_final_sharing_error": 0.0005605048397013812,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 35
+    }
+  ],
+  "frontier": [
+    {
+      "mode": "frequency_and_share",
+      "ramp": 20,
+      "charge_delay": 0,
+      "cases": 12,
+      "passed": 12,
+      "worst_nadir": 49.12230483679309,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04021191154902226,
+      "max_final_sharing_error": 0.0004998621653182767,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 25
+    },
+    {
+      "mode": "frequency_and_share",
+      "ramp": 20,
+      "charge_delay": 10,
+      "cases": 12,
+      "passed": 12,
+      "worst_nadir": 49.184141473616336,
+      "worst_peak": 50,
+      "max_final_frequency_error": 0.04350199447162595,
+      "max_final_sharing_error": 0.0005605048397013812,
+      "battery_kwh": 11.331938633193865,
+      "full_charge_time_s": 35
+    }
+  ],
+  "step_max_nadir_error_hz": 0.0001922190852283734,
+  "step_classification_changes": 0,
+  "reference": [
+    {
+      "parameters": {
+        "H": 1.5,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "droop",
+        "ramp": 1,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.000026247363408060664,
+      "final_error_hz": 0,
+      "share_error_pu": 5.440092820663267e-15
+    },
+    {
+      "parameters": {
+        "H": 1.5,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "droop",
+        "ramp": 10,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.000009150875392549551,
+      "final_error_hz": 0,
+      "share_error_pu": 5.551115123125783e-15
+    },
+    {
+      "parameters": {
+        "H": 1.5,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "droop",
+        "ramp": 30,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.000006026869428410464,
+      "final_error_hz": 7.105427357601002e-15,
+      "share_error_pu": 4.440892098500626e-15
+    },
+    {
+      "parameters": {
+        "H": 1.5,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "frequency_and_share",
+        "ramp": 1,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.000009733238037767933,
+      "final_error_hz": 6.568118919858534e-7,
+      "share_error_pu": 1.5353841642529176e-8
+    },
+    {
+      "parameters": {
+        "H": 1.5,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "frequency_and_share",
+        "ramp": 10,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.0000031567786322739266,
+      "final_error_hz": 2.2026824808563106e-13,
+      "share_error_pu": 5.329070518200751e-15
+    },
+    {
+      "parameters": {
+        "H": 1.5,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "frequency_and_share",
+        "ramp": 30,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 5.728594842935308e-7,
+      "final_error_hz": 1.9895196601282805e-13,
+      "share_error_pu": 4.440892098500626e-15
+    },
+    {
+      "parameters": {
+        "H": 3,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "droop",
+        "ramp": 1,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.00006616074460197297,
+      "final_error_hz": 1.4210854715202004e-14,
+      "share_error_pu": 5.218048215738236e-15
+    },
+    {
+      "parameters": {
+        "H": 3,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "droop",
+        "ramp": 10,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 1.758344581048732e-9,
+      "final_error_hz": 2.1316282072803006e-14,
+      "share_error_pu": 5.551115123125783e-15
+    },
+    {
+      "parameters": {
+        "H": 3,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "droop",
+        "ramp": 30,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 6.635758609263576e-11,
+      "final_error_hz": 1.4210854715202004e-14,
+      "share_error_pu": 4.773959005888173e-15
+    },
+    {
+      "parameters": {
+        "H": 3,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "frequency_and_share",
+        "ramp": 1,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.00007239845465534245,
+      "final_error_hz": 6.101934673097276e-7,
+      "share_error_pu": 1.4383204294254881e-8
+    },
+    {
+      "parameters": {
+        "H": 3,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "frequency_and_share",
+        "ramp": 10,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 7.832596793377888e-10,
+      "final_error_hz": 8.854783573042369e-11,
+      "share_error_pu": 2.0867751970854442e-12
+    },
+    {
+      "parameters": {
+        "H": 3,
+        "T": 1,
+        "droop": [
+          0.03,
+          0.05
+        ],
+        "mode": "frequency_and_share",
+        "ramp": 30,
+        "charge_delay": 10
+      },
+      "nadir_error_hz": 0.000006269749668774693,
+      "final_error_hz": 8.220908398470783e-10,
+      "share_error_pu": 1.9378276761017332e-11
+    }
+  ],
+  "examples": [
+    {
+      "H": 1.5,
+      "T": 1,
+      "droop": [
+        0.03,
+        0.05
+      ],
+      "mode": "droop",
+      "ramp": 1,
+      "charge_delay": 10,
+      "nadir_hz": 45.16665421400431,
+      "peak_hz": 50,
+      "final_hz": 47.989792127377264,
+      "final_pm_mw": [
+        2.499999999999993,
+        2.210207872622744
+      ],
+      "final_share_spread_pu": 0.11591685095089965,
+      "max_share_spread_pu": 0.2785426292679626,
+      "battery_kwh": 3.0509065550906573,
+      "end_load_mw": 4.7102078726227345,
+      "full_charge_time_s": 16,
+      "balance_residual_mws": 3.9968028886505635e-15,
+      "flags": {
+        "nadir": true,
+        "overfrequency": false,
+        "steady_frequency": true,
+        "sharing": true,
+        "power_balance": false
+      },
+      "pass_screen": false
+    },
+    {
+      "H": 1.5,
+      "T": 1,
+      "droop": [
+        0.03,
+        0.05
+      ],
+      "mode": "droop",
+      "ramp": 10,
+      "charge_delay": 10,
+      "nadir_hz": 47.7777493226194,
+      "peak_hz": 50,
+      "final_hz": 47.989792127377264,
+      "final_pm_mw": [
+        2.499999999999993,
+        2.210207872622744
+      ],
+      "final_share_spread_pu": 0.11591685095089965,
+      "max_share_spread_pu": 0.34344569909512845,
+      "battery_kwh": 6.973500697350071,
+      "end_load_mw": 4.7102078726227345,
+      "full_charge_time_s": 25,
+      "balance_residual_mws": 2.3314683517128287e-15,
+      "flags": {
+        "nadir": true,
+        "overfrequency": false,
+        "steady_frequency": true,
+        "sharing": true,
+        "power_balance": false
+      },
+      "pass_screen": false
+    },
+    {
+      "H": 1.5,
+      "T": 1,
+      "droop": [
+        0.03,
+        0.05
+      ],
+      "mode": "frequency_integral",
+      "ramp": 1,
+      "charge_delay": 10,
+      "nadir_hz": 45.25502566083074,
+      "peak_hz": 50,
+      "final_hz": 49.90483866041132,
+      "final_pm_mw": [
+        2.2118295480146632,
+        2.499999999999993
+      ],
+      "final_share_spread_pu": 0.11526818079413192,
+      "max_share_spread_pu": 0.249451362359014,
+      "battery_kwh": 3.0509065550906573,
+      "end_load_mw": 4.7102078726227345,
+      "full_charge_time_s": 16,
+      "balance_residual_mws": 2.6645352591003757e-15,
+      "flags": {
+        "nadir": true,
+        "overfrequency": false,
+        "steady_frequency": true,
+        "sharing": true,
+        "power_balance": false
+      },
+      "pass_screen": false
+    },
+    {
+      "H": 1.5,
+      "T": 1,
+      "droop": [
+        0.03,
+        0.05
+      ],
+      "mode": "frequency_integral",
+      "ramp": 10,
+      "charge_delay": 10,
+      "nadir_hz": 48.7869829902803,
+      "peak_hz": 50,
+      "final_hz": 49.972654873125336,
+      "final_pm_mw": [
+        2.2106738698384683,
+        2.499999999999993
+      ],
+      "final_share_spread_pu": 0.11573045206460986,
+      "max_share_spread_pu": 0.26750173231309937,
+      "battery_kwh": 6.973500697350071,
+      "end_load_mw": 4.7102078726227345,
+      "full_charge_time_s": 25,
+      "balance_residual_mws": 6.106226635438361e-16,
+      "flags": {
+        "nadir": true,
+        "overfrequency": false,
+        "steady_frequency": false,
+        "sharing": true,
+        "power_balance": false
+      },
+      "pass_screen": false
+    },
+    {
+      "H": 1.5,
+      "T": 1,
+      "droop": [
+        0.03,
+        0.05
+      ],
+      "mode": "frequency_and_share",
+      "ramp": 1,
+      "charge_delay": 10,
+      "nadir_hz": 45.301013201920405,
+      "peak_hz": 50,
+      "final_hz": 49.96316242834531,
+      "final_pm_mw": [
+        2.3544189924731542,
+        2.3565718090218306
+      ],
+      "final_share_spread_pu": 0.0008611266194706868,
+      "max_share_spread_pu": 0.11659821727436892,
+      "battery_kwh": 3.0509065550906573,
+      "end_load_mw": 4.7102078726227345,
+      "full_charge_time_s": 16,
+      "balance_residual_mws": 1.7763568394002505e-15,
+      "flags": {
+        "nadir": true,
+        "overfrequency": false,
+        "steady_frequency": false,
+        "sharing": false,
+        "power_balance": false
+      },
+      "pass_screen": false
+    },
+    {
+      "H": 1.5,
+      "T": 1,
+      "droop": [
+        0.03,
+        0.05
+      ],
+      "mode": "frequency_and_share",
+      "ramp": 10,
+      "charge_delay": 10,
+      "nadir_hz": 48.8798483284602,
+      "peak_hz": 50,
+      "final_hz": 49.983867495480716,
+      "final_pm_mw": [
+        2.3548039746399265,
+        2.3557467708433846
+      ],
+      "final_share_spread_pu": 0.0003771184813832207,
+      "max_share_spread_pu": 0.061325282488755156,
+      "battery_kwh": 6.973500697350071,
+      "end_load_mw": 4.7102078726227345,
+      "full_charge_time_s": 25,
+      "balance_residual_mws": 9.43689570931383e-16,
+      "flags": {
+        "nadir": true,
+        "overfrequency": false,
+        "steady_frequency": false,
+        "sharing": false,
+        "power_balance": false
+      },
+      "pass_screen": false
+    }
+  ]
+}
