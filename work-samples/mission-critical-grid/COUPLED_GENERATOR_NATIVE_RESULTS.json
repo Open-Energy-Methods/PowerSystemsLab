@@ -1,0 +1,552 @@
+{
+  "run": 48837028108,
+  "job": 150166456421,
+  "tested_head": "a4409a151e517b7155fcde148771758520f20df0",
+  "classification": "synthetic classical two-machine RMS dynamics; not OEM model validation",
+  "cases": 192,
+  "passed": 72,
+  "step_min_v_error": 2.8541558005912293e-10,
+  "step_nadir_error_hz": 0.00000847068906750792,
+  "step_pass_changes": 0,
+  "step_stop_changes": 0,
+  "max_kcl_error": 7.113229329843195e-15,
+  "max_energy_residual_mws": 5.038070655105642e-14,
+  "groups": [
+    {
+      "mode": "reactive_droop",
+      "ramp": 10,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9871857908777668,
+      "nadir": 48.8785864351851,
+      "max_mva": 2.4496439816651527,
+      "max_i_pu": 0.7891071358078532
+    },
+    {
+      "mode": "reactive_droop",
+      "ramp": 10,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9824232518214978,
+      "nadir": 48.87858665097152,
+      "max_mva": 2.449649120953976,
+      "max_i_pu": 0.7891042057363319
+    },
+    {
+      "mode": "reactive_droop",
+      "ramp": 10,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.989277534333157,
+      "nadir": 48.87858650389561,
+      "max_mva": 2.4288105354381155,
+      "max_i_pu": 0.7812236525351619
+    },
+    {
+      "mode": "reactive_droop",
+      "ramp": 10,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9845874779407014,
+      "nadir": 48.878586735557356,
+      "max_mva": 2.428814872894173,
+      "max_i_pu": 0.7812211889545589
+    },
+    {
+      "mode": "reactive_droop",
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9879922694074359,
+      "nadir": 49.184099917616926,
+      "max_mva": 2.449046685727212,
+      "max_i_pu": 0.7902506523536196
+    },
+    {
+      "mode": "reactive_droop",
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9824232518214978,
+      "nadir": 49.184099899258875,
+      "max_mva": 2.4490455644614277,
+      "max_i_pu": 0.7902502904782711
+    },
+    {
+      "mode": "reactive_droop",
+      "ramp": 20,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.990067297094502,
+      "nadir": 49.184099507152354,
+      "max_mva": 2.428213297907148,
+      "max_i_pu": 0.782385207464014
+    },
+    {
+      "mode": "reactive_droop",
+      "ramp": 20,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.9845874779407014,
+      "nadir": 49.18409948846579,
+      "max_mva": 2.4282123503818775,
+      "max_i_pu": 0.7823849041406499
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 10,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9949821815372418,
+      "nadir": 48.87858442494846,
+      "max_mva": 2.4540656743948586,
+      "max_i_pu": 0.7833690583527878
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 10,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9868504349788815,
+      "nadir": 48.878584309869254,
+      "max_mva": 2.45406567149104,
+      "max_i_pu": 0.7833689796288891
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 10,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9964901659794814,
+      "nadir": 48.8785852460137,
+      "max_mva": 2.430142167041987,
+      "max_i_pu": 0.7762501127572582
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 10,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9884647477690814,
+      "nadir": 48.87858515781937,
+      "max_mva": 2.4301421645869494,
+      "max_i_pu": 0.7762500323257545
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 4,
+      "stopped": 0,
+      "min_v": 0.9949821815372418,
+      "nadir": 49.18410017216162,
+      "max_mva": 2.457564507685241,
+      "max_i_pu": 0.7845005007109195
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 4,
+      "stopped": 0,
+      "min_v": 0.9868504349788815,
+      "nadir": 49.18410017046161,
+      "max_mva": 2.4575645076433146,
+      "max_i_pu": 0.784500500004833
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 20,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.997483252752098,
+      "nadir": 49.184099725369585,
+      "max_mva": 2.433695289034777,
+      "max_i_pu": 0.777399896647152
+    },
+    {
+      "mode": "voltage_integral",
+      "ramp": 20,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.9884647477690814,
+      "nadir": 49.18409972418362,
+      "max_mva": 2.4336952889958026,
+      "max_i_pu": 0.7773998959134586
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 10,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9949476492498066,
+      "nadir": 48.87858313695486,
+      "max_mva": 2.4498489370395458,
+      "max_i_pu": 0.7807560833715885
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 10,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9867605201576312,
+      "nadir": 48.878582980531974,
+      "max_mva": 2.4498489375147607,
+      "max_i_pu": 0.7807560042216156
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 10,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9964759646727922,
+      "nadir": 48.87858333172627,
+      "max_mva": 2.429043395118523,
+      "max_i_pu": 0.7745929706059754
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 10,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 0,
+      "stopped": 0,
+      "min_v": 0.9883859946137233,
+      "nadir": 48.87858321990258,
+      "max_mva": 2.4290433926207187,
+      "max_i_pu": 0.7745928896134254
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.9949476492498066,
+      "nadir": 49.18410216741651,
+      "max_mva": 2.4489410789193284,
+      "max_i_pu": 0.7819200056129901
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.9867605201576312,
+      "nadir": 49.18410216384324,
+      "max_mva": 2.448941078847073,
+      "max_i_pu": 0.7819200048937165
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 20,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.9974689131177362,
+      "nadir": 49.184101561962045,
+      "max_mva": 2.4281824143440236,
+      "max_i_pu": 0.775768972764718
+    },
+    {
+      "mode": "voltage_and_share",
+      "ramp": 20,
+      "cooling_pf": 0.98,
+      "pulse_mvar": 0.6,
+      "cases": 8,
+      "passed": 8,
+      "stopped": 0,
+      "min_v": 0.9883859946137233,
+      "nadir": 49.18410155856805,
+      "max_mva": 2.4281824142732362,
+      "max_i_pu": 0.7757689720161061
+    }
+  ],
+  "references": [
+    {
+      "mode": "reactive_droop",
+      "reference": {
+        "nadir": 49.18535260058087,
+        "min_v": 0.9824242763155439,
+        "final_v": 0.9891701150404247,
+        "final_hz": [
+          49.97721347863996,
+          49.97721268847687
+        ]
+      },
+      "error": {
+        "min_v": 1.3805796506005663e-9,
+        "nadir": 1.0104152181611425e-8,
+        "final_v": 1.2212453270876722e-15
+      }
+    },
+    {
+      "mode": "voltage_integral",
+      "reference": {
+        "nadir": 49.18535263023458,
+        "min_v": 0.9868507723086517,
+        "final_v": 1.0000000528945225,
+        "final_hz": [
+          49.977213472775055,
+          49.97721268316209
+        ]
+      },
+      "error": {
+        "min_v": 1.1007195155343652e-10,
+        "nadir": 3.0395099770430534e-9,
+        "final_v": 2.220446049250313e-16
+      }
+    },
+    {
+      "mode": "voltage_and_share",
+      "reference": {
+        "nadir": 49.18535502020484,
+        "min_v": 0.9867612392212277,
+        "final_v": 1.0000000837414658,
+        "final_hz": [
+          49.977213479755804,
+          49.97721270230199
+        ]
+      },
+      "error": {
+        "min_v": 2.289110456743515e-9,
+        "nadir": 1.0579626064100012e-9,
+        "final_v": 8.881784197001252e-16
+      }
+    }
+  ],
+  "examples": [
+    {
+      "H": 1.5,
+      "T": 1,
+      "link": [
+        0.02,
+        0.06
+      ],
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "mode": "reactive_droop",
+      "stopped_s": null,
+      "min_v": 0.9824242776961235,
+      "max_v": 1,
+      "nadir": 49.18535261068502,
+      "peak": 50,
+      "max_terminal_mva": 2.4490455644614277,
+      "max_current_pu": 0.7902502904782711,
+      "max_angle_deg": 1.7933953551223667,
+      "kcl_error_pu": 5.9674487573602164e-15,
+      "energy_residual_mws": 8.992806499463768e-15,
+      "final": {
+        "voltage": 0.9891701150404235,
+        "frequency_hz": [
+          49.97721347863902,
+          49.97721268847593
+        ],
+        "p_mw": [
+          2.35443810074483,
+          2.3557697718779047
+        ],
+        "q_mvar": [
+          0.573654060034195,
+          0.5742618614391742
+        ],
+        "qspread_pu": 0.0001944964495934065,
+        "pspread_pu": 0.0005326684532298842
+      },
+      "flags": {
+        "voltage": false,
+        "frequency": false,
+        "final_voltage": true,
+        "final_frequency": false,
+        "sharing": false,
+        "stator": false,
+        "power": false
+      },
+      "passed": false
+    },
+    {
+      "H": 1.5,
+      "T": 1,
+      "link": [
+        0.02,
+        0.06
+      ],
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "mode": "voltage_integral",
+      "stopped_s": null,
+      "min_v": 0.9868507724187237,
+      "max_v": 1.000000314541415,
+      "nadir": 49.18535263327409,
+      "peak": 50,
+      "max_terminal_mva": 2.4575645076433146,
+      "max_current_pu": 0.784500500004833,
+      "max_angle_deg": 1.801332639379238,
+      "kcl_error_pu": 6.165737292347812e-15,
+      "energy_residual_mws": 8.715250743307479e-15,
+      "final": {
+        "voltage": 1.0000000528945223,
+        "frequency_hz": [
+          49.97721347277191,
+          49.97721268315894
+        ],
+        "p_mw": [
+          2.354438100571421,
+          2.355769772051312
+        ],
+        "q_mvar": [
+          0.6108150166803015,
+          0.5334705238011661
+        ],
+        "qspread_pu": 0.024750237721323315,
+        "pspread_pu": 0.0005326685919565533
+      },
+      "flags": {
+        "voltage": false,
+        "frequency": false,
+        "final_voltage": false,
+        "final_frequency": false,
+        "sharing": true,
+        "stator": false,
+        "power": false
+      },
+      "passed": false
+    },
+    {
+      "H": 1.5,
+      "T": 1,
+      "link": [
+        0.02,
+        0.06
+      ],
+      "ramp": 20,
+      "cooling_pf": 0.9,
+      "pulse_mvar": 0.6,
+      "mode": "voltage_and_share",
+      "stopped_s": null,
+      "min_v": 0.9867612415103382,
+      "max_v": 1.0000009532201115,
+      "nadir": 49.185355019146876,
+      "peak": 50.00000014106378,
+      "max_terminal_mva": 2.448941078847073,
+      "max_current_pu": 0.7819200048937165,
+      "max_angle_deg": 1.7554852416322217,
+      "kcl_error_pu": 5.721958498152797e-15,
+      "energy_residual_mws": 9.603429163007604e-15,
+      "final": {
+        "voltage": 1.0000000837414666,
+        "frequency_hz": [
+          49.977213479761005,
+          49.97721270230719
+        ],
+        "p_mw": [
+          2.3544381008446678,
+          2.3557697717780672
+        ],
+        "q_mvar": [
+          0.5723310019766452,
+          0.572332924019331
+        ],
+        "qspread_pu": 6.150536594473621e-7,
+        "pspread_pu": 0.0005326683733598847
+      },
+      "flags": {
+        "voltage": false,
+        "frequency": false,
+        "final_voltage": false,
+        "final_frequency": false,
+        "sharing": false,
+        "stator": false,
+        "power": false
+      },
+      "passed": true
+    }
+  ],
+  "independent_nominal_equilibria": [
+    {
+      "cooling_pf": 0.9,
+      "P_mw": 4.7102078726227345,
+      "Q_bus_mvar": 0.9967084617824733,
+      "S_bus_mva": 4.814507862814845,
+      "P_per_set_mw": 2.3551039363113673,
+      "Q_per_set_terminal_mvar": 0.572312108460395,
+      "S_per_set_terminal_mva": 2.423645126729505,
+      "link_Q_mvar": 0.14791575513831678
+    },
+    {
+      "cooling_pf": 0.98,
+      "P_mw": 4.7102078726227345,
+      "Q_bus_mvar": 0.8054493197238565,
+      "S_bus_mva": 4.778577906653905,
+      "P_per_set_mw": 2.3551039363113673,
+      "Q_per_set_terminal_mvar": 0.47562633078542516,
+      "S_per_set_terminal_mva": 2.402651651273173,
+      "link_Q_mvar": 0.14580334184699384
+    }
+  ]
+}

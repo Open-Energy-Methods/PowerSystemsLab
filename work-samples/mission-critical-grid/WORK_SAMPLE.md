@@ -48,3 +48,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Generator-loss contingency and priority shedding
 [Contingency results](GENERATOR_CONTINGENCY_RESULTS.md): Cummins T016-informed 864 cases at two timesteps and six adaptive reference comparisons, four tests passed. 136 pass the illustrative engineering screen; 728 failures retained. Charge-only and single UPS battery transfer cannot balance surviving capacity. Eight sampled policy/trigger groups pass all 12 rated-capacity variants at assumed 20 ms additional delay; derating fails reserve gate. Conditional battery bridge retains low-priority IT temporarily at battery energy cost. No actual UPS, breaker, generator, cooling or continuity qualification.
+
+## Coupled voltage-frequency and reactive sharing
+[Coupled RMS results](COUPLED_GENERATOR_RESULTS.md): Cummins T016 and STAMFORD representative reactance motivate classical two-machine AC network and separate P/Q control. 192 cases at two steps, five tests, three adaptive and rectangular KCL endpoint comparisons passed numerical gates. 72/192 engineering passes, including all 32 sampled explicit sharing cases with 20 s ramp. No model stops; 120 engineering failures retained. Generic controlled EMF only, no identified AVR, actual generator pairing, full capability curve or generator-loss voltage qualification.
