@@ -47,3 +47,5 @@ Coupled generator contingency: [results](COUPLED_CONTINGENCY_RESULTS.md), [proto
 Generation architecture: [results](GENERATION_ARCHITECTURE_RESULTS.md), [protocol](GENERATION_ARCHITECTURE_PROTOCOL.md), run 48846156703. Four tests, 832 cases at two timesteps, four adaptive references and 64 nodal fault checks passed; 328 engineering failures retained. Physical design gates open.
 
 Sectionalised generation: [results](SECTIONALISED_GENERATION_RESULTS.md), [protocol](SECTIONALISED_GENERATION_PROTOCOL.md), corrected successful run 48851400255. Five tests, 1584 static/fault cases, 30 native comparisons; first failed native transformer argument order retained. Physical design gates open.
+
+MV dynamics and resilience: [results](MV_DYNAMIC_RESILIENCE_RESULTS.md), [protocol](MV_DYNAMIC_RESILIENCE_PROTOCOL.md), run 48952525285, initial grid 48952297130. Four tests, 1152 paired cases, four adaptive references and 1080 static restoration cases. 428 dynamic engineering failures retained. Physical design gates open.
