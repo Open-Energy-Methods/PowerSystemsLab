@@ -45,3 +45,5 @@ Coupled RMS dynamics: [results](COUPLED_GENERATOR_RESULTS.md), [protocol](COUPLE
 Coupled generator contingency: [results](COUPLED_CONTINGENCY_RESULTS.md), [protocol](COUPLED_CONTINGENCY_PROTOCOL.md), run 48839571796. Five tests, 576 cases at two steps, six adaptive references, two exact coherent reductions. Numerical checks passed; no strict whole-event duty passes. Physical design gates open.
 
 Generation architecture: [results](GENERATION_ARCHITECTURE_RESULTS.md), [protocol](GENERATION_ARCHITECTURE_PROTOCOL.md), run 48846156703. Four tests, 832 cases at two timesteps, four adaptive references and 64 nodal fault checks passed; 328 engineering failures retained. Physical design gates open.
+
+Sectionalised generation: [results](SECTIONALISED_GENERATION_RESULTS.md), [protocol](SECTIONALISED_GENERATION_PROTOCOL.md), corrected successful run 48851400255. Five tests, 1584 static/fault cases, 30 native comparisons; first failed native transformer argument order retained. Physical design gates open.

@@ -57,3 +57,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Generation architecture and online reserve
 [Architecture results](GENERATION_ARCHITECTURE_RESULTS.md): 64 static variants, 832 paired dynamic cases, four unit tests and adaptive references, 64 independent nodal fault checks passed. 504 strict engineering passes; 5×1.5 MW with charging inhibition passes all 32 sampled variants, but worst sampled bus initial current 92.162 kA. Smallest robust retain-charging capacity 10 MW. Symmetric generic model, no actual N−1 service or equipment qualification.
+
+## Sectionalised generation and MV distribution
+[Sectionalised generation results](SECTIONALISED_GENERATION_RESULTS.md): 432 LV and 1152 MV static/fault cases, five tests and 30 native pandapower comparisons passed. Six LV groups pass all sampled states at 85 kA initial-current screen, none at 65 kA; all 144 MV groups pass the sampled 65 kA LV/16 kA MV screen. Representative 5×1.5 MW, 20 kV, 3.15 MVA/8% local transformer yields 35.173 kA local initial current and .977764 pu minimum LV voltage. Static equilibria only, not transfer dynamics or actual equipment/continuity qualification.
