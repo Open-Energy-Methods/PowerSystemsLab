@@ -14,7 +14,7 @@ BANKS=((5,1.5),(4,2.),(5,2.))
 HORIZON=90.
 def cases():
     return [dict(n=n,r=r,mva=m,vk=v,link=l,derate=d,H=h,T=t,R=R,action=a)
-       for (n,r),m,v,l,d,h,t,R,a in product(BANKS,(2.5,3.15),(6.,10.),(.02,.06),(.95,1.),(1.5,3.),(.2,1.),(.03,.05),('retain','inhibit80'))]
+       for (n,r),m,v,l,d,h,t,R,a in product(BANKS,(2.5,3.15),(6.,8.,10.),(.02,.06),(.95,1.),(1.5,3.),(.2,1.),(.03,.05),('retain','inhibit80'))]
 
 def parameters(rows):
     c={k:np.asarray([r[k] for r in rows]) for k in ('n','r','mva','vk','link','derate','H','T','R')}
@@ -159,8 +159,8 @@ def topology_screen():
     return groups,rows
 
 def run():
-    rs=cases();assert len(rs)==768
-    ids=[i for i,r in enumerate(rs) if r['n']==5 and r['r']==1.5 and r['mva']==3.15 and r['vk']==10 and r['link']==.06 and r['derate']==.95 and r['H']==1.5 and r['T']==1 and r['R']==.05]
+    rs=cases();assert len(rs)==1152
+    ids=[i for i,r in enumerate(rs) if r['n']==5 and r['r']==1.5 and r['mva']==3.15 and r['vk'] in (8,10) and r['link']==.06 and r['derate']==.95 and r['H']==1.5 and r['T']==1 and r['R']==.05]
     a,traces=simulate(rs,trace_indices=ids);b,_=simulate(rs,.005)
     good=[(x,z) for x,z in zip(a,b) if x['stop_s'] is None and z['stop_s'] is None]
     df=max(abs(x['nadir']-z['nadir']) for x,z in good);dv=max(abs(x['min_lv']-z['min_lv']) for x,z in good)
@@ -174,7 +174,7 @@ def run():
         assert e['nadir']<.005 and e['lv']<.001 and e['final']<.001
         refs.append(dict(action=x['action'],reference=q,error=e))
     groups=[]
-    for (n,r),m,v,act in product(BANKS,(2.5,3.15),(6.,10.),('retain','inhibit80')):
+    for (n,r),m,v,act in product(BANKS,(2.5,3.15),(6.,8.,10.),('retain','inhibit80')):
         z=[x for x in a if x['n']==n and x['r']==r and x['mva']==m and x['vk']==v and x['action']==act];assert len(z)==32
         groups.append(dict(n=n,r=r,mva=m,vk=v,action=act,cases=len(z),passed=sum(x['passed'] for x in z),stopped=sum(x['stop_s'] is not None for x in z),
             min_lv=min(x['min_lv'] for x in z),nadir=min(x['nadir'] for x in z),max_transformer_i=max(x['max_transformer_i'] for x in z),max_loss_kw=max(x['max_loss_kw'] for x in z)))

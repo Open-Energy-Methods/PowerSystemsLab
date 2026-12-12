@@ -22,4 +22,4 @@ class MVResilience(unittest.TestCase):
         self.assertFalse(f('dual_section',5,1.5,('mv',0))['restored_all'])
         self.assertTrue(f('dual_section',6,2,('mv',0))['restored_all'])
         self.assertFalse(f('dual_section',6,2,('lv',0))['restored_all'])
-    def test_grid(self):self.assertEqual(len(cases()),768)
+    def test_grid(self):self.assertEqual(len(cases()),1152)
