@@ -60,3 +60,6 @@ Separate [generator AC duty evidence](GENERATOR_AC_DUTY_RESULTS.json): analytica
 
 ## Sectionalised generation and MV distribution
 [Sectionalised generation results](SECTIONALISED_GENERATION_RESULTS.md): 432 LV and 1152 MV static/fault cases, five tests and 30 native pandapower comparisons passed. Six LV groups pass all sampled states at 85 kA initial-current screen, none at 65 kA; all 144 MV groups pass the sampled 65 kA LV/16 kA MV screen. Representative 5×1.5 MW, 20 kV, 3.15 MVA/8% local transformer yields 35.173 kA local initial current and .977764 pu minimum LV voltage. Static equilibria only, not transfer dynamics or actual equipment/continuity qualification.
+
+## MV dynamics and supply resilience
+[MV resilience results](MV_DYNAMIC_RESILIENCE_RESULTS.md): 1152 cases at two steps, four tests and four adaptive references passed numerical gates; 724 engineering passes. 5×1.5 MW with 3.15 MVA/8% transformer and charge inhibition passes all 32 sampled dynamic cases. 1080 separate static topology cases show 6×2 MW dual sections can restore both blocks after either MV section loss in sampled conditions; shared final LV bus remains failure point. No dynamic transfer or actual service qualification.

@@ -1,0 +1,931 @@
+{
+  "run": 48952525285,
+  "job": 150562886751,
+  "tested_head": "4296b4f635f9cfca8e2f89a34ba3545ad870bb3c",
+  "classification": "symmetric MV generator loss dynamics plus separate post-isolation static assignment",
+  "cases": 1152,
+  "passed": 724,
+  "step_nadir_error": 0.0000904976796931578,
+  "step_lv_error": 0,
+  "step_pass_changes": 0,
+  "step_stop_changes": 0,
+  "max_balance": 2.6645352591003757e-15,
+  "max_network_error": 2.1039843101064374e-15,
+  "groups": [
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 2.5,
+      "vk": 6,
+      "action": "retain",
+      "cases": 32,
+      "passed": 28,
+      "stopped": 0,
+      "min_lv": 0.9636120013819183,
+      "nadir": 48.94242083800906,
+      "max_transformer_i": 0.9992627439073709,
+      "max_loss_kw": 49.9263015680631
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 2.5,
+      "vk": 6,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9636120013819183,
+      "nadir": 49.39613466436406,
+      "max_transformer_i": 0.9992627439073709,
+      "max_loss_kw": 49.9263015680631
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 2.5,
+      "vk": 8,
+      "action": "retain",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.957050954885182,
+      "nadir": 48.942080497443634,
+      "max_transformer_i": 1.0061131726037398,
+      "max_loss_kw": 50.61318580433838
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 2.5,
+      "vk": 8,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.957050954885182,
+      "nadir": 49.39613233761048,
+      "max_transformer_i": 1.0061131726037398,
+      "max_loss_kw": 50.61318580433838
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 2.5,
+      "vk": 10,
+      "action": "retain",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9499354497502273,
+      "nadir": 48.94170433123201,
+      "max_transformer_i": 1.013649477778886,
+      "max_loss_kw": 51.37426319007066
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 2.5,
+      "vk": 10,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9499354497502273,
+      "nadir": 49.39613426118815,
+      "max_transformer_i": 1.013649477778886,
+      "max_loss_kw": 51.37426319007066
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 6,
+      "action": "retain",
+      "cases": 32,
+      "passed": 28,
+      "stopped": 0,
+      "min_lv": 0.9693697816210464,
+      "nadir": 48.94760737164816,
+      "max_transformer_i": 0.7883550857075796,
+      "max_loss_kw": 39.15473569314365
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 6,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9693697816210464,
+      "nadir": 49.39671714460658,
+      "max_transformer_i": 0.7883550857075796,
+      "max_loss_kw": 39.15473569314365
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 8,
+      "action": "retain",
+      "cases": 32,
+      "passed": 28,
+      "stopped": 0,
+      "min_lv": 0.9644892440615128,
+      "nadir": 48.9474101868551,
+      "max_transformer_i": 0.7923443438872174,
+      "max_loss_kw": 39.552002235274664
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 8,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9644892440615128,
+      "nadir": 49.396713864499596,
+      "max_transformer_i": 0.7923443438872174,
+      "max_loss_kw": 39.552002235274664
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 10,
+      "action": "retain",
+      "cases": 32,
+      "passed": 28,
+      "stopped": 0,
+      "min_lv": 0.9592880302737369,
+      "nadir": 48.94719713553105,
+      "max_transformer_i": 0.7966403969974772,
+      "max_loss_kw": 39.98206309408303
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 10,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9592880302737369,
+      "nadir": 49.39671237621361,
+      "max_transformer_i": 0.7966403969974772,
+      "max_loss_kw": 39.98206309408303
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 6,
+      "action": "retain",
+      "cases": 32,
+      "passed": 12,
+      "stopped": 0,
+      "min_lv": 0.9604488840736292,
+      "nadir": 48.61129589361845,
+      "max_transformer_i": 1.0025536897694516,
+      "max_loss_kw": 50.2556950435169
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 6,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 16,
+      "stopped": 0,
+      "min_lv": 0.9604488840736292,
+      "nadir": 49.1462300359543,
+      "max_transformer_i": 1.0025536897694516,
+      "max_loss_kw": 50.2556950435169
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 8,
+      "action": "retain",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9536378979346546,
+      "nadir": 48.61078504631755,
+      "max_transformer_i": 1.0097140378422222,
+      "max_loss_kw": 50.97612191078227
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 8,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9536378979346546,
+      "nadir": 49.14618891762022,
+      "max_transformer_i": 1.0097140378422222,
+      "max_loss_kw": 50.97612191078227
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 10,
+      "action": "retain",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9462488844859697,
+      "nadir": 48.610220447208015,
+      "max_transformer_i": 1.0175986343022698,
+      "max_loss_kw": 51.77534902669212
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 10,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9462488844859697,
+      "nadir": 49.14614811078741,
+      "max_transformer_i": 1.0175986343022698,
+      "max_loss_kw": 51.77534902669212
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 6,
+      "action": "retain",
+      "cases": 32,
+      "passed": 24,
+      "stopped": 0,
+      "min_lv": 0.9663607459849778,
+      "nadir": 48.619088703267494,
+      "max_transformer_i": 0.7908098507180852,
+      "max_loss_kw": 39.39895385954362
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 6,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9663607459849778,
+      "nadir": 49.14738204753118,
+      "max_transformer_i": 0.7908098507180852,
+      "max_loss_kw": 39.39895385954362
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 8,
+      "action": "retain",
+      "cases": 32,
+      "passed": 24,
+      "stopped": 0,
+      "min_lv": 0.9612952320554667,
+      "nadir": 48.61879710989201,
+      "max_transformer_i": 0.7949769974809393,
+      "max_loss_kw": 39.81527087100023
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 8,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9612952320554667,
+      "nadir": 49.147356232844444,
+      "max_transformer_i": 0.7949769974809393,
+      "max_loss_kw": 39.81527087100023
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 10,
+      "action": "retain",
+      "cases": 32,
+      "passed": 24,
+      "stopped": 0,
+      "min_lv": 0.9558968140156645,
+      "nadir": 48.61848204842846,
+      "max_transformer_i": 0.7994666224085504,
+      "max_loss_kw": 40.2662534617555
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 10,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9558968140156645,
+      "nadir": 49.14733046410571,
+      "max_transformer_i": 0.7994666224085504,
+      "max_loss_kw": 40.2662534617555
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 6,
+      "action": "retain",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9679217022259087,
+      "nadir": 49.247428171545046,
+      "max_transformer_i": 0.9948134961212307,
+      "max_loss_kw": 49.48269460324717
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 6,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9679217022259087,
+      "nadir": 49.547174013449414,
+      "max_transformer_i": 0.9948134961212307,
+      "max_loss_kw": 49.48269460324717
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 8,
+      "action": "retain",
+      "cases": 32,
+      "passed": 16,
+      "stopped": 0,
+      "min_lv": 0.9616724139281402,
+      "nadir": 49.24731207904577,
+      "max_transformer_i": 1.0012781469209542,
+      "max_loss_kw": 50.12789637507353
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 8,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 16,
+      "stopped": 0,
+      "min_lv": 0.9616724139281402,
+      "nadir": 49.54717547094695,
+      "max_transformer_i": 1.0012781469209542,
+      "max_loss_kw": 50.12789637507353
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 10,
+      "action": "retain",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9549029916488525,
+      "nadir": 49.24718383030967,
+      "max_transformer_i": 1.0083763282595912,
+      "max_loss_kw": 50.84114096971426
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 2.5,
+      "vk": 10,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 0,
+      "stopped": 0,
+      "min_lv": 0.9549029916488525,
+      "nadir": 49.547180432829656,
+      "max_transformer_i": 1.0083763282595912,
+      "max_loss_kw": 50.84114096971426
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 6,
+      "action": "retain",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9734845365985841,
+      "nadir": 49.24915490805848,
+      "max_transformer_i": 0.7850228417005852,
+      "max_loss_kw": 38.82443430547511
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 6,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9734845365985841,
+      "nadir": 49.54759388543237,
+      "max_transformer_i": 0.7850228417005852,
+      "max_loss_kw": 38.82443430547511
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 8,
+      "action": "retain",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9688321334768633,
+      "nadir": 49.2490876176089,
+      "max_transformer_i": 0.7887925790917707,
+      "max_loss_kw": 39.1982051683053
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 8,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9688321334768633,
+      "nadir": 49.54759328817881,
+      "max_transformer_i": 0.7887925790917707,
+      "max_loss_kw": 39.1982051683053
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 10,
+      "action": "retain",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9638768961047632,
+      "nadir": 49.24901495084419,
+      "max_transformer_i": 0.7928477177537164,
+      "max_loss_kw": 39.60227272347794
+    },
+    {
+      "n": 5,
+      "r": 2,
+      "mva": 3.15,
+      "vk": 10,
+      "action": "inhibit80",
+      "cases": 32,
+      "passed": 32,
+      "stopped": 0,
+      "min_lv": 0.9638768961047632,
+      "nadir": 49.54759417458954,
+      "max_transformer_i": 0.7928477177537164,
+      "max_loss_kw": 39.60227272347794
+    }
+  ],
+  "references": [
+    {
+      "action": "retain",
+      "reference": {
+        "nadir": 48.9474110256602,
+        "min_lv": 0.9644892440615128,
+        "final_lv": 0.9777641060290192,
+        "final_hz": 49.999365391742316
+      },
+      "error": {
+        "nadir": 8.388051000451924e-7,
+        "lv": 0,
+        "final": 1.1213252548714081e-14
+      }
+    },
+    {
+      "action": "inhibit80",
+      "reference": {
+        "nadir": 49.39669330211845,
+        "min_lv": 0.9644892440615128,
+        "final_lv": 0.9793838694425914,
+        "final_hz": 49.99976230185412
+      },
+      "error": {
+        "nadir": 0.00002056238114533926,
+        "lv": 0,
+        "final": 1.1324274851176597e-14
+      }
+    },
+    {
+      "action": "retain",
+      "reference": {
+        "nadir": 48.94719855263789,
+        "min_lv": 0.9592880302737369,
+        "final_lv": 0.9733445662819606,
+        "final_hz": 49.99936502326327
+      },
+      "error": {
+        "nadir": 0.0000014171068443147306,
+        "lv": 0,
+        "final": 1.0880185641326534e-14
+      }
+    },
+    {
+      "action": "inhibit80",
+      "reference": {
+        "nadir": 49.396692026612875,
+        "min_lv": 0.9592880302737369,
+        "final_lv": 0.9753299612883223,
+        "final_hz": 49.999762306783985
+      },
+      "error": {
+        "nadir": 0.000020349600731606188,
+        "lv": 0,
+        "final": 1.1213252548714081e-14
+      }
+    }
+  ],
+  "examples": [
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 8,
+      "link": 0.06,
+      "derate": 0.95,
+      "H": 1.5,
+      "T": 1,
+      "R": 0.05,
+      "action": "retain",
+      "min_lv": 0.9644892440615128,
+      "min_mv": 0.987079133870247,
+      "nadir": 48.9474101868551,
+      "peak_hz": 50,
+      "max_gen_i": 0.6655692488652626,
+      "max_gen_mva_pu": 0.6645335618094281,
+      "max_transformer_i": 0.7923443438872174,
+      "max_transformer_mva_pu": 0.7821065686911838,
+      "max_loss_kw": 39.552002235274664,
+      "final": {
+        "lv": 0.977764106029008,
+        "mv": 0.9999999999999865,
+        "hz": 49.99936538950053,
+        "gen_mw": 4.748693189861677,
+        "loss_kw": 38.48531723894233,
+        "reserve_mw": 0.9513068101383224
+      },
+      "stop_s": null,
+      "flags": {
+        "lv": false,
+        "mv": false,
+        "frequency": true,
+        "generator": false,
+        "transformer": false,
+        "reserve": false,
+        "final": false
+      },
+      "passed": false,
+      "balance_error": 6.938893903907228e-16,
+      "network_error": 2.0328117071991352e-15
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 8,
+      "link": 0.06,
+      "derate": 0.95,
+      "H": 1.5,
+      "T": 1,
+      "R": 0.05,
+      "action": "inhibit80",
+      "min_lv": 0.9644892440615128,
+      "min_mv": 0.987079133870247,
+      "nadir": 49.396713864499596,
+      "peak_hz": 50.01717489343767,
+      "max_gen_i": 0.6655692488652626,
+      "max_gen_mva_pu": 0.6645335618094281,
+      "max_transformer_i": 0.7923443438872174,
+      "max_transformer_mva_pu": 0.7821065686911838,
+      "max_loss_kw": 39.552002235274664,
+      "final": {
+        "lv": 0.97938386944258,
+        "mv": 0.9999999999999863,
+        "hz": 49.99976230185412,
+        "gen_mw": 4.363775481206442,
+        "loss_kw": 32.51497700476058,
+        "reserve_mw": 1.336224518793557
+      },
+      "stop_s": null,
+      "flags": {
+        "lv": false,
+        "mv": false,
+        "frequency": false,
+        "generator": false,
+        "transformer": false,
+        "reserve": false,
+        "final": false
+      },
+      "passed": true,
+      "balance_error": 2.220446049250313e-16,
+      "network_error": 1.837759205860786e-15
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 10,
+      "link": 0.06,
+      "derate": 0.95,
+      "H": 1.5,
+      "T": 1,
+      "R": 0.05,
+      "action": "retain",
+      "min_lv": 0.9592880302737369,
+      "min_mv": 0.9864156620719696,
+      "nadir": 48.94719713553105,
+      "peak_hz": 50,
+      "max_gen_i": 0.6691779334778809,
+      "max_gen_mva_pu": 0.668153418935382,
+      "max_transformer_i": 0.7966403969974772,
+      "max_transformer_mva_pu": 0.7858185646375433,
+      "max_loss_kw": 39.98206309408303,
+      "final": {
+        "lv": 0.9733445662819498,
+        "mv": 0.9999999999999866,
+        "hz": 49.999365020886366,
+        "gen_mw": 4.749043473907066,
+        "loss_kw": 38.83560128433139,
+        "reserve_mw": 0.9509565260929334
+      },
+      "stop_s": null,
+      "flags": {
+        "lv": false,
+        "mv": false,
+        "frequency": true,
+        "generator": false,
+        "transformer": false,
+        "reserve": false,
+        "final": false
+      },
+      "passed": false,
+      "balance_error": 5.828670879282072e-16,
+      "network_error": 1.9210713437255345e-15
+    },
+    {
+      "n": 5,
+      "r": 1.5,
+      "mva": 3.15,
+      "vk": 10,
+      "link": 0.06,
+      "derate": 0.95,
+      "H": 1.5,
+      "T": 1,
+      "R": 0.05,
+      "action": "inhibit80",
+      "min_lv": 0.9592880302737369,
+      "min_mv": 0.9864156620719696,
+      "nadir": 49.39671237621361,
+      "peak_hz": 50.01717993170831,
+      "max_gen_i": 0.6691779334778809,
+      "max_gen_mva_pu": 0.668153418935382,
+      "max_transformer_i": 0.7966403969974772,
+      "max_transformer_mva_pu": 0.7858185646375433,
+      "max_loss_kw": 39.98206309408303,
+      "final": {
+        "lv": 0.9753299612883111,
+        "mv": 0.9999999999999865,
+        "hz": 49.999762306783985,
+        "gen_mw": 4.364046336551874,
+        "loss_kw": 32.785832350191946,
+        "reserve_mw": 1.3359536634481257
+      },
+      "stop_s": null,
+      "flags": {
+        "lv": false,
+        "mv": false,
+        "frequency": false,
+        "generator": false,
+        "transformer": false,
+        "reserve": false,
+        "final": false
+      },
+      "passed": true,
+      "balance_error": 2.3288662664988635e-16,
+      "network_error": 1.8916728007031485e-15
+    }
+  ],
+  "topology_cases": 1080,
+  "topology_summary": [
+    {
+      "kind": "common_radial",
+      "n": 5,
+      "r": 1.5,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 0,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_radial",
+      "n": 4,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 0,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_radial",
+      "n": 5,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 0,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_radial",
+      "n": 6,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 0,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_radial",
+      "n": 6,
+      "r": 2.5,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 0,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_spare",
+      "n": 5,
+      "r": 1.5,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_spare",
+      "n": 4,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_spare",
+      "n": 5,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_spare",
+      "n": 6,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "common_spare",
+      "n": 6,
+      "r": 2.5,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "dual_section",
+      "n": 5,
+      "r": 1.5,
+      "events": {
+        "normal": 1,
+        "gen": 1,
+        "mv": 0,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "dual_section",
+      "n": 4,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 0,
+        "mv": 0,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "dual_section",
+      "n": 5,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 2,
+        "mv": 1,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "dual_section",
+      "n": 6,
+      "r": 2,
+      "events": {
+        "normal": 1,
+        "gen": 2,
+        "mv": 2,
+        "tr": 4,
+        "lv": 0
+      }
+    },
+    {
+      "kind": "dual_section",
+      "n": 6,
+      "r": 2.5,
+      "events": {
+        "normal": 1,
+        "gen": 2,
+        "mv": 2,
+        "tr": 4,
+        "lv": 0
+      }
+    }
+  ]
+}
