@@ -1,0 +1,31 @@
+name: MV dynamics and resilience verification
+on:
+  pull_request:
+    paths:
+      - 'work-samples/mission-critical-grid/mv_dynamic_resilience.py'
+      - 'work-samples/mission-critical-grid/test_mv_dynamic_resilience.py'
+      - '.github/workflows/mv-dynamic-resilience.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - run: python -m pip freeze > mv-resilience-environment.txt
+      - run: python -m unittest discover -s work-samples/mission-critical-grid -p 'test_mv_dynamic_resilience.py' -v
+      - run: python work-samples/mission-critical-grid/mv_dynamic_resilience.py
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mv-dynamic-resilience
+          path: |
+            mv-resilience-results.json
+            mv-resilience-environment.txt
