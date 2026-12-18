@@ -1,0 +1,30 @@
+name: MV section transfer and restoration verification
+on:
+  pull_request:
+    paths:
+      - 'work-samples/mission-critical-grid/mv_section_transfer.py'
+      - 'work-samples/mission-critical-grid/test_mv_section_transfer.py'
+      - '.github/workflows/mv-section-transfer.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0
+      - run: python -m pip freeze > mv-section-transfer-environment.txt
+      - run: python -m unittest discover -s work-samples/mission-critical-grid -p 'test_mv_section_transfer.py' -v
+      - run: python work-samples/mission-critical-grid/mv_section_transfer.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mv-section-transfer
+          path: |
+            mv-section-transfer-results.json
+            mv-section-transfer-environment.txt
